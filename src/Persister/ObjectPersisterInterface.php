@@ -9,7 +9,7 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Persister;
+namespace FOS\ElasticaBundleLegacy\Persister;
 
 /**
  * Inserts, replaces and deletes single documents in an elastica type

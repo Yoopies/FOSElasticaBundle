@@ -9,9 +9,9 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Event;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Event;
 
-use FOS\ElasticaBundle\Exception\AliasIsIndexException;
+use FOS\ElasticaBundleLegacy\Exception\AliasIsIndexException;
 use PHPUnit\Framework\TestCase;
 
 class AliasIsIndexExceptionTest extends TestCase

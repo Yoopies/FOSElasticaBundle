@@ -18,15 +18,15 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Index;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Index;
 
 use Elastica\Client;
 use Elastica\Exception\ResponseException;
 use Elastica\Request;
 use Elastica\Response;
-use FOS\ElasticaBundle\Configuration\IndexConfig;
-use FOS\ElasticaBundle\Elastica\Index;
-use FOS\ElasticaBundle\Index\AliasProcessor;
+use FOS\ElasticaBundleLegacy\Configuration\IndexConfig;
+use FOS\ElasticaBundleLegacy\Elastica\Index;
+use FOS\ElasticaBundleLegacy\Index\AliasProcessor;
 use PHPUnit\Framework\TestCase;
 
 class AliasProcessorTest extends TestCase
@@ -118,7 +118,7 @@ class AliasProcessorTest extends TestCase
     }
 
     /**
-     * @expectedException \FOS\ElasticaBundle\Exception\AliasIsIndexException
+     * @expectedException \FOS\ElasticaBundleLegacy\Exception\AliasIsIndexException
      */
     public function testSwitchAliasThrowsWhenAliasIsAnIndex()
     {

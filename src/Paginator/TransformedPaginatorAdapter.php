@@ -9,11 +9,11 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Paginator;
+namespace FOS\ElasticaBundleLegacy\Paginator;
 
 use Elastica\Query;
 use Elastica\SearchableInterface;
-use FOS\ElasticaBundle\Transformer\ElasticaToModelTransformerInterface;
+use FOS\ElasticaBundleLegacy\Transformer\ElasticaToModelTransformerInterface;
 
 /**
  * Allows pagination of \Elastica\Query.

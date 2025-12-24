@@ -9,14 +9,14 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Persister\Listener;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Persister\Listener;
 
-use FOS\ElasticaBundle\Persister\Event\Events;
-use FOS\ElasticaBundle\Persister\Event\PreInsertObjectsEvent;
-use FOS\ElasticaBundle\Persister\Listener\FilterObjectsListener;
-use FOS\ElasticaBundle\Persister\ObjectPersisterInterface;
-use FOS\ElasticaBundle\Provider\IndexableInterface;
-use FOS\ElasticaBundle\Provider\PagerInterface;
+use FOS\ElasticaBundleLegacy\Persister\Event\Events;
+use FOS\ElasticaBundleLegacy\Persister\Event\PreInsertObjectsEvent;
+use FOS\ElasticaBundleLegacy\Persister\Listener\FilterObjectsListener;
+use FOS\ElasticaBundleLegacy\Persister\ObjectPersisterInterface;
+use FOS\ElasticaBundleLegacy\Provider\IndexableInterface;
+use FOS\ElasticaBundleLegacy\Provider\PagerInterface;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\EventDispatcher\EventSubscriberInterface;
 

@@ -9,7 +9,7 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Transformer;
+namespace FOS\ElasticaBundleLegacy\Transformer;
 
 /**
  * Indicates that the model should have elastica highlights injected.

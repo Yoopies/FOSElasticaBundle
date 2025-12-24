@@ -1,4 +1,4 @@
-FOS\ElasticaBundle\Tests\Functional\TypeObj:
+FOS\ElasticaBundleLegacy\Tests\Functional\TypeObj:
     properties:
         field1:
             type: text

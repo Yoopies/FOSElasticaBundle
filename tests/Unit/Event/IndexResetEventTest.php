@@ -9,9 +9,9 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Event;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Event;
 
-use FOS\ElasticaBundle\Event\IndexResetEvent;
+use FOS\ElasticaBundleLegacy\Event\IndexResetEvent;
 use PHPUnit\Framework\TestCase;
 
 class IndexResetEventTest extends TestCase

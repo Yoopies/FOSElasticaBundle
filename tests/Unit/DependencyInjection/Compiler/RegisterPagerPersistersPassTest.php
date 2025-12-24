@@ -1,10 +1,10 @@
 <?php
 
-namespace FOS\ElasticaBundle\Tests\Unit\DependencyInjection\Compiler;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\DependencyInjection\Compiler;
 
-use FOS\ElasticaBundle\DependencyInjection\Compiler\RegisterPagerPersistersPass;
-use FOS\ElasticaBundle\Persister\PagerPersisterInterface;
-use FOS\ElasticaBundle\Persister\PagerPersisterRegistry;
+use FOS\ElasticaBundleLegacy\DependencyInjection\Compiler\RegisterPagerPersistersPass;
+use FOS\ElasticaBundleLegacy\Persister\PagerPersisterInterface;
+use FOS\ElasticaBundleLegacy\Persister\PagerPersisterRegistry;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface;
 use Symfony\Component\DependencyInjection\Definition;
@@ -101,7 +101,7 @@ class RegisterPagerPersistersPassTest extends TestCase
         $container->setDefinition('a_foo_persister', $persister);
 
         $this->expectException(\InvalidArgumentException::class);
-        $this->expectExceptionMessage('Elastica pager persister "a_foo_persister" with class "stdClass" must implement "FOS\ElasticaBundle\Persister\PagerPersisterInterface".');
+        $this->expectExceptionMessage('Elastica pager persister "a_foo_persister" with class "stdClass" must implement "FOS\ElasticaBundleLegacy\Persister\PagerPersisterInterface".');
 
         $pass->process($container);
     }

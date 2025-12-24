@@ -9,14 +9,14 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Event;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Event;
 
-use FOS\ElasticaBundle\Paginator\RawPaginatorAdapter;
+use FOS\ElasticaBundleLegacy\Paginator\RawPaginatorAdapter;
 use Elastica\Query;
 use Elastica\ResultSet;
 use Elastica\SearchableInterface;
 use InvalidArgumentException;
-use FOS\ElasticaBundle\Tests\Unit\UnitTestHelper;
+use FOS\ElasticaBundleLegacy\Tests\Unit\UnitTestHelper;
 
 class RawPaginatorAdapterTest extends UnitTestHelper
 {

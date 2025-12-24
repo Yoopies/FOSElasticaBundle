@@ -9,14 +9,14 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Doctrine;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Doctrine;
 
 use Doctrine\Persistence\ManagerRegistry;;
 use Elastica\Result;
-use FOS\ElasticaBundle\Doctrine\AbstractElasticaToModelTransformer;
-use FOS\ElasticaBundle\Doctrine\ORM\ElasticaToModelTransformer;
-use FOS\ElasticaBundle\HybridResult;
-use FOS\ElasticaBundle\Transformer\HighlightableModelInterface;
+use FOS\ElasticaBundleLegacy\Doctrine\AbstractElasticaToModelTransformer;
+use FOS\ElasticaBundleLegacy\Doctrine\ORM\ElasticaToModelTransformer;
+use FOS\ElasticaBundleLegacy\HybridResult;
+use FOS\ElasticaBundleLegacy\Transformer\HighlightableModelInterface;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\PropertyAccess\PropertyAccess;
 use Symfony\Component\PropertyAccess\PropertyAccessorInterface;

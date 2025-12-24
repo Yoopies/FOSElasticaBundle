@@ -9,10 +9,10 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Doctrine\ORM;
+namespace FOS\ElasticaBundleLegacy\Doctrine\ORM;
 
 use Doctrine\ORM\Query;
-use FOS\ElasticaBundle\Doctrine\AbstractElasticaToModelTransformer;
+use FOS\ElasticaBundleLegacy\Doctrine\AbstractElasticaToModelTransformer;
 
 /**
  * Maps Elastica documents with Doctrine objects

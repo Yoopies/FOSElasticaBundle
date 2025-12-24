@@ -9,7 +9,7 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Event;
+namespace FOS\ElasticaBundleLegacy\Event;
 
 use Elastica\Document;
 use Symfony\Component\EventDispatcher\Event;
@@ -17,12 +17,12 @@ use Symfony\Component\EventDispatcher\Event;
 class TransformEvent extends Event
 {
     /**
-     * @Event("FOS\ElasticaBundle\Event\TransformEvent")
+     * @Event("FOS\ElasticaBundleLegacy\Event\TransformEvent")
      */
     const PRE_TRANSFORM = 'fos_elastica.pre_transform';
 
     /**
-     * @Event("FOS\ElasticaBundle\Event\TransformEvent")
+     * @Event("FOS\ElasticaBundleLegacy\Event\TransformEvent")
      */
     const POST_TRANSFORM = 'fos_elastica.post_transform';
 

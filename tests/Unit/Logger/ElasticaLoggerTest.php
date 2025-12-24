@@ -9,9 +9,9 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Logger;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Logger;
 
-use FOS\ElasticaBundle\Logger\ElasticaLogger;
+use FOS\ElasticaBundleLegacy\Logger\ElasticaLogger;
 use PHPUnit\Framework\TestCase;
 use Psr\Log\LoggerInterface;
 

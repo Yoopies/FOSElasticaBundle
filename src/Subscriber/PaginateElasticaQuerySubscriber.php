@@ -9,10 +9,10 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Subscriber;
+namespace FOS\ElasticaBundleLegacy\Subscriber;
 
-use FOS\ElasticaBundle\Paginator\PaginatorAdapterInterface;
-use FOS\ElasticaBundle\Paginator\PartialResultsInterface;
+use FOS\ElasticaBundleLegacy\Paginator\PaginatorAdapterInterface;
+use FOS\ElasticaBundleLegacy\Paginator\PartialResultsInterface;
 use Knp\Component\Pager\Event\ItemsEvent;
 use Symfony\Component\EventDispatcher\EventSubscriberInterface;
 use Symfony\Component\HttpFoundation\Request;

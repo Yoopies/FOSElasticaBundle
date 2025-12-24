@@ -1,5 +1,5 @@
 <?php
-namespace FOS\ElasticaBundle\Elastica;
+namespace FOS\ElasticaBundleLegacy\Elastica;
 
 use Elastica\IndexTemplate as BaseIndexTemplate;
 

@@ -40,8 +40,8 @@ Now let's implement `PopulateListener` by creating `AppBundle\EventListener\Popu
 <?php
 namespace AppBundle\EventListener;
 
-use FOS\ElasticaBundle\Event\IndexPopulateEvent;
-use FOS\ElasticaBundle\Index\IndexManager;
+use FOS\ElasticaBundleLegacy\Event\IndexPopulateEvent;
+use FOS\ElasticaBundleLegacy\Index\IndexManager;
 
 class PopulateListener
 {

@@ -9,7 +9,7 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\DependencyInjection;
+namespace FOS\ElasticaBundleLegacy\DependencyInjection;
 
 use Symfony\Component\Config\Definition\Builder\ArrayNodeDefinition;
 use Symfony\Component\Config\Definition\Builder\TreeBuilder;
@@ -63,7 +63,7 @@ class Configuration implements ConfigurationInterface
                 ->arrayNode('serializer')
                     ->treatNullLike([])
                     ->children()
-                        ->scalarNode('callback_class')->defaultValue('FOS\ElasticaBundle\Serializer\Callback')->end()
+                        ->scalarNode('callback_class')->defaultValue('FOS\ElasticaBundleLegacy\Serializer\Callback')->end()
                         ->scalarNode('serializer')->defaultValue('serializer')->end()
                     ->end()
                 ->end()

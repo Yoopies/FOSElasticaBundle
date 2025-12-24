@@ -1,10 +1,10 @@
 <?php
 
-namespace FOS\ElasticaBundle\Tests\Unit\DependencyInjection\Compiler;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\DependencyInjection\Compiler;
 
-use FOS\ElasticaBundle\DependencyInjection\Compiler\RegisterPagerProvidersPass;
-use FOS\ElasticaBundle\Provider\PagerProviderInterface;
-use FOS\ElasticaBundle\Provider\PagerProviderRegistry;
+use FOS\ElasticaBundleLegacy\DependencyInjection\Compiler\RegisterPagerProvidersPass;
+use FOS\ElasticaBundleLegacy\Provider\PagerProviderInterface;
+use FOS\ElasticaBundleLegacy\Provider\PagerProviderRegistry;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface;
 use Symfony\Component\DependencyInjection\Definition;
@@ -110,7 +110,7 @@ class RegisterPagerProvidersPassTest extends TestCase
         $container->setDefinition('a_foo_provider', $provider);
 
         $this->expectException(\InvalidArgumentException::class);
-        $this->expectExceptionMessage('Elastica provider "a_foo_provider" with class "stdClass" must implement "FOS\ElasticaBundle\Provider\PagerProviderInterface".');
+        $this->expectExceptionMessage('Elastica provider "a_foo_provider" with class "stdClass" must implement "FOS\ElasticaBundleLegacy\Provider\PagerProviderInterface".');
 
         $pass->process($container);
     }

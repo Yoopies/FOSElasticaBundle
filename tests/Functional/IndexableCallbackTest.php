@@ -18,7 +18,7 @@
  * with this source code in the file LICENSE.
  */
 
-namespace FOS\ElasticaBundle\Tests\Functional;
+namespace FOS\ElasticaBundleLegacy\Tests\Functional;
 
 /**
  * @group functional
@@ -36,7 +36,7 @@ class IndexableCallbackTest extends WebTestCase
     {
         static::bootKernel(['test_case' => 'ORM']);
 
-        /** @var \FOS\ElasticaBundle\Provider\Indexable $in */
+        /** @var \FOS\ElasticaBundleLegacy\Provider\Indexable $in */
         $in = static::$kernel->getContainer()->get('test_alias.fos_elastica.indexable');
 
         $this->assertTrue($in->isObjectIndexable('index', 'type', new TypeObj()));

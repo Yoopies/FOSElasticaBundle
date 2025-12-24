@@ -9,10 +9,10 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Functional;
+namespace FOS\ElasticaBundleLegacy\Tests\Functional;
 
-use FOS\ElasticaBundle\DataCollector\ElasticaDataCollector;
-use FOS\ElasticaBundle\Logger\ElasticaLogger;
+use FOS\ElasticaBundleLegacy\DataCollector\ElasticaDataCollector;
+use FOS\ElasticaBundleLegacy\Logger\ElasticaLogger;
 use Psr\Log\LoggerInterface;
 use Symfony\Bridge\Twig\Extension\CodeExtension;
 use Symfony\Bridge\Twig\Extension\HttpKernelExtension;

@@ -60,7 +60,7 @@ Here is a simple implementation of `QueuePagerPersister` that is aware of AWS, a
 ```php
 namespace AppBundle\Listener;
 
-use FOS\ElasticaBundle\Persister\Event\PrePersistEvent;
+use FOS\ElasticaBundleLegacy\Persister\Event\PrePersistEvent;
 
 /**
  * Specifies AWS SQS queue name.

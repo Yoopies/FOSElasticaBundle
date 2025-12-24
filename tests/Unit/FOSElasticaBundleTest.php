@@ -9,9 +9,9 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit;
 
-use FOS\ElasticaBundle\FOSElasticaBundle;
+use FOS\ElasticaBundleLegacy\FOSElasticaBundle;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\DependencyInjection\ContainerBuilder;
 

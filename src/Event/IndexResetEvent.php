@@ -9,7 +9,7 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Event;
+namespace FOS\ElasticaBundleLegacy\Event;
 
 /**
  * Index ResetEvent.
@@ -19,12 +19,12 @@ namespace FOS\ElasticaBundle\Event;
 class IndexResetEvent extends IndexEvent
 {
     /**
-     * @Event("FOS\ElasticaBundle\Event\IndexResetEvent")
+     * @Event("FOS\ElasticaBundleLegacy\Event\IndexResetEvent")
      */
     const PRE_INDEX_RESET = 'elastica.index.pre_reset';
 
     /**
-     * @Event("FOS\ElasticaBundle\Event\IndexResetEvent")
+     * @Event("FOS\ElasticaBundleLegacy\Event\IndexResetEvent")
      */
     const POST_INDEX_RESET = 'elastica.index.post_reset';
 

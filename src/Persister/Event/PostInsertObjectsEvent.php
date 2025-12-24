@@ -1,8 +1,8 @@
 <?php
-namespace FOS\ElasticaBundle\Persister\Event;
+namespace FOS\ElasticaBundleLegacy\Persister\Event;
 
-use FOS\ElasticaBundle\Persister\ObjectPersisterInterface;
-use FOS\ElasticaBundle\Provider\PagerInterface;
+use FOS\ElasticaBundleLegacy\Persister\ObjectPersisterInterface;
+use FOS\ElasticaBundleLegacy\Provider\PagerInterface;
 use Symfony\Component\EventDispatcher\Event;
 
 final class PostInsertObjectsEvent extends Event implements PersistEvent

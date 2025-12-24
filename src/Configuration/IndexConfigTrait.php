@@ -8,7 +8,7 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Configuration;
+namespace FOS\ElasticaBundleLegacy\Configuration;
 
 /**
  * Index configuration trait class
@@ -87,7 +87,7 @@ trait IndexConfigTrait
     }
 
     /**
-     * @return \FOS\ElasticaBundle\Configuration\TypeConfig[]
+     * @return \FOS\ElasticaBundleLegacy\Configuration\TypeConfig[]
      */
     public function getTypes()
     {

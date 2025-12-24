@@ -1,9 +1,9 @@
 <?php
 
-namespace FOS\ElasticaBundle\Tests\Functional;
+namespace FOS\ElasticaBundleLegacy\Tests\Functional;
 
 use Elastica\Request;
-use FOS\ElasticaBundle\Elastica\Client;
+use FOS\ElasticaBundleLegacy\Elastica\Client;
 use Symfony\Bundle\FrameworkBundle\Console\Application;
 use Symfony\Component\Console\Tester\CommandTester;
 

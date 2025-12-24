@@ -1,6 +1,6 @@
 <?php
 
-namespace FOS\ElasticaBundle\Index;
+namespace FOS\ElasticaBundleLegacy\Index;
 
 use Elastica\IndexTemplate;
 

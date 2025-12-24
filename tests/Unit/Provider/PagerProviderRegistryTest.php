@@ -9,9 +9,9 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Provider;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Provider;
 
-use FOS\ElasticaBundle\Provider\PagerProviderRegistry;
+use FOS\ElasticaBundleLegacy\Provider\PagerProviderRegistry;
 use Symfony\Component\DependencyInjection\Container;
 use PHPUnit\Framework\TestCase;
 

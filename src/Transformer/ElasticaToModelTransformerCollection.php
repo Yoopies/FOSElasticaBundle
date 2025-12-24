@@ -9,9 +9,9 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Transformer;
+namespace FOS\ElasticaBundleLegacy\Transformer;
 
-use FOS\ElasticaBundle\HybridResult;
+use FOS\ElasticaBundleLegacy\HybridResult;
 
 /**
  * Holds a collection of transformers for an index wide transformation.

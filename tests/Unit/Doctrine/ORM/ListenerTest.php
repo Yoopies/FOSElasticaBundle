@@ -9,9 +9,9 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Doctrine\ORM;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Doctrine\ORM;
 
-use FOS\ElasticaBundle\Tests\Unit\Doctrine\ListenerTest as BaseListenerTest;
+use FOS\ElasticaBundleLegacy\Tests\Unit\Doctrine\ListenerTest as BaseListenerTest;
 
 class ListenerTest extends BaseListenerTest
 {
@@ -27,7 +27,7 @@ class ListenerTest extends BaseListenerTest
 
     protected function getListenerClass()
     {
-        return \FOS\ElasticaBundle\Doctrine\Listener::class;
+        return \FOS\ElasticaBundleLegacy\Doctrine\Listener::class;
     }
 
     protected function getObjectManagerClass()

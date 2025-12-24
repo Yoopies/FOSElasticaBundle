@@ -9,9 +9,9 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Functional;
+namespace FOS\ElasticaBundleLegacy\Tests\Functional;
 
-use FOS\ElasticaBundle\Repository;
+use FOS\ElasticaBundleLegacy\Repository;
 
 class TypeObjectRepository extends Repository
 {

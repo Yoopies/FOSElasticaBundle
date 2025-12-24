@@ -18,7 +18,7 @@
  * with this source code in the file LICENSE.
  */
 
-namespace FOS\ElasticaBundle\Tests\Functional;
+namespace FOS\ElasticaBundleLegacy\Tests\Functional;
 
 /**
  * @group functional
@@ -101,7 +101,7 @@ class MappingToElasticaTest extends WebTestCase
     }
 
     /**
-     * @return \FOS\ElasticaBundle\Index\Resetter $resetter
+     * @return \FOS\ElasticaBundleLegacy\Index\Resetter $resetter
      */
     private function getResetter()
     {

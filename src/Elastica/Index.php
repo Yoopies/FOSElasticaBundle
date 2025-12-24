@@ -9,7 +9,7 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Elastica;
+namespace FOS\ElasticaBundleLegacy\Elastica;
 
 use Elastica\Index as BaseIndex;
 

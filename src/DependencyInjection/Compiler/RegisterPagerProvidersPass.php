@@ -9,9 +9,9 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\DependencyInjection\Compiler;
+namespace FOS\ElasticaBundleLegacy\DependencyInjection\Compiler;
 
-use FOS\ElasticaBundle\Provider\PagerProviderInterface;
+use FOS\ElasticaBundleLegacy\Provider\PagerProviderInterface;
 use Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface;
 use Symfony\Component\DependencyInjection\ContainerBuilder;
 

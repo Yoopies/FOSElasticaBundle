@@ -1,15 +1,15 @@
 <?php
 
-namespace FOS\ElasticaBundle\Persister;
+namespace FOS\ElasticaBundleLegacy\Persister;
 
-use FOS\ElasticaBundle\Persister\Event\Events;
-use FOS\ElasticaBundle\Persister\Event\OnExceptionEvent;
-use FOS\ElasticaBundle\Persister\Event\PostInsertObjectsEvent;
-use FOS\ElasticaBundle\Persister\Event\PostPersistEvent;
-use FOS\ElasticaBundle\Persister\Event\PreFetchObjectsEvent;
-use FOS\ElasticaBundle\Persister\Event\PreInsertObjectsEvent;
-use FOS\ElasticaBundle\Persister\Event\PrePersistEvent;
-use FOS\ElasticaBundle\Provider\PagerInterface;
+use FOS\ElasticaBundleLegacy\Persister\Event\Events;
+use FOS\ElasticaBundleLegacy\Persister\Event\OnExceptionEvent;
+use FOS\ElasticaBundleLegacy\Persister\Event\PostInsertObjectsEvent;
+use FOS\ElasticaBundleLegacy\Persister\Event\PostPersistEvent;
+use FOS\ElasticaBundleLegacy\Persister\Event\PreFetchObjectsEvent;
+use FOS\ElasticaBundleLegacy\Persister\Event\PreInsertObjectsEvent;
+use FOS\ElasticaBundleLegacy\Persister\Event\PrePersistEvent;
+use FOS\ElasticaBundleLegacy\Provider\PagerInterface;
 use Symfony\Component\EventDispatcher\EventDispatcherInterface;
 use Symfony\Component\EventDispatcher\LegacyEventDispatcherProxy;
 

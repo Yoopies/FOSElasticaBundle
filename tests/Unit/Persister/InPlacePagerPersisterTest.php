@@ -1,18 +1,18 @@
 <?php
-namespace FOS\ElasticaBundle\Tests\Unit\Persister;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Persister;
 
-use FOS\ElasticaBundle\Persister\Event\Events;
-use FOS\ElasticaBundle\Persister\InPlacePagerPersister;
-use FOS\ElasticaBundle\Persister\ObjectPersisterInterface;
-use FOS\ElasticaBundle\Persister\Event\OnExceptionEvent;
-use FOS\ElasticaBundle\Persister\PagerPersisterInterface;
-use FOS\ElasticaBundle\Persister\PersisterRegistry;
-use FOS\ElasticaBundle\Persister\Event\PostInsertObjectsEvent;
-use FOS\ElasticaBundle\Persister\Event\PostPersistEvent;
-use FOS\ElasticaBundle\Persister\Event\PreFetchObjectsEvent;
-use FOS\ElasticaBundle\Persister\Event\PreInsertObjectsEvent;
-use FOS\ElasticaBundle\Persister\Event\PrePersistEvent;
-use FOS\ElasticaBundle\Provider\PagerfantaPager;
+use FOS\ElasticaBundleLegacy\Persister\Event\Events;
+use FOS\ElasticaBundleLegacy\Persister\InPlacePagerPersister;
+use FOS\ElasticaBundleLegacy\Persister\ObjectPersisterInterface;
+use FOS\ElasticaBundleLegacy\Persister\Event\OnExceptionEvent;
+use FOS\ElasticaBundleLegacy\Persister\PagerPersisterInterface;
+use FOS\ElasticaBundleLegacy\Persister\PersisterRegistry;
+use FOS\ElasticaBundleLegacy\Persister\Event\PostInsertObjectsEvent;
+use FOS\ElasticaBundleLegacy\Persister\Event\PostPersistEvent;
+use FOS\ElasticaBundleLegacy\Persister\Event\PreFetchObjectsEvent;
+use FOS\ElasticaBundleLegacy\Persister\Event\PreInsertObjectsEvent;
+use FOS\ElasticaBundleLegacy\Persister\Event\PrePersistEvent;
+use FOS\ElasticaBundleLegacy\Provider\PagerfantaPager;
 use Pagerfanta\Adapter\ArrayAdapter;
 use Pagerfanta\Pagerfanta;
 use PHPUnit\Framework\TestCase;

@@ -9,9 +9,9 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Provider;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Provider;
 
-use FOS\ElasticaBundle\Provider\Indexable;
+use FOS\ElasticaBundleLegacy\Provider\Indexable;
 use PHPUnit\Framework\TestCase;
 
 class IndexableTest extends TestCase

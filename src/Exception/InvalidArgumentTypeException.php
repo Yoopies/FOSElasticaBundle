@@ -9,7 +9,7 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Exception;
+namespace FOS\ElasticaBundleLegacy\Exception;
 
 class InvalidArgumentTypeException extends \InvalidArgumentException
 {

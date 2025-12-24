@@ -9,11 +9,11 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Transformer;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Transformer;
 
-use FOS\ElasticaBundle\Transformer\AbstractElasticaToModelTransformer;
+use FOS\ElasticaBundleLegacy\Transformer\AbstractElasticaToModelTransformer;
 use Symfony\Component\PropertyAccess\PropertyAccessorInterface;
-use FOS\ElasticaBundle\Tests\Unit\UnitTestHelper;
+use FOS\ElasticaBundleLegacy\Tests\Unit\UnitTestHelper;
 
 class AbstractElasticaToModelTransformerTest extends UnitTestHelper
 {

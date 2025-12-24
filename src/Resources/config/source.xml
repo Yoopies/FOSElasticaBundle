@@ -7,12 +7,12 @@
     <services>
         <defaults public="false" />
 
-        <service id="fos_elastica.config_source.container" class="FOS\ElasticaBundle\Configuration\Source\ContainerSource">
+        <service id="fos_elastica.config_source.container" class="FOS\ElasticaBundleLegacy\Configuration\Source\ContainerSource">
             <argument type="collection" /> <!-- index configs -->
             <tag name="fos_elastica.config_source" />
         </service>
 
-        <service id="fos_elastica.config_source.template_container" class="FOS\ElasticaBundle\Configuration\Source\TemplateContainerSource">
+        <service id="fos_elastica.config_source.template_container" class="FOS\ElasticaBundleLegacy\Configuration\Source\TemplateContainerSource">
             <argument type="collection" /> <!-- index configs -->
             <tag name="fos_elastica.config_source" source="index_template" />
         </service>

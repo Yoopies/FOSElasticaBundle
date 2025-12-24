@@ -9,9 +9,9 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle;
+namespace FOS\ElasticaBundleLegacy;
 
-use FOS\ElasticaBundle\Finder\PaginatedFinderInterface;
+use FOS\ElasticaBundleLegacy\Finder\PaginatedFinderInterface;
 
 /**
  * @author Richard Miller <info@limethinking.co.uk>

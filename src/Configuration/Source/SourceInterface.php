@@ -9,7 +9,7 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Configuration\Source;
+namespace FOS\ElasticaBundleLegacy\Configuration\Source;
 
 /**
  * Represents a source of index and type information (ie, the Container configuration or
@@ -20,7 +20,7 @@ interface SourceInterface
     /**
      * Should return all configuration available from the data source.
      *
-     * @return \FOS\ElasticaBundle\Configuration\IndexConfig[]
+     * @return \FOS\ElasticaBundleLegacy\Configuration\IndexConfig[]
      */
     public function getConfiguration();
 }

@@ -1,6 +1,6 @@
 <?php
 
-namespace FOS\ElasticaBundle\Configuration;
+namespace FOS\ElasticaBundleLegacy\Configuration;
 
 /**
  * Index template configuration class

@@ -1,17 +1,17 @@
 <?php
 
-namespace FOS\ElasticaBundle\Tests\Unit\Doctrine;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Doctrine;
 
 use Doctrine\ORM\EntityManager;
 use Doctrine\ORM\EntityRepository;
 use Doctrine\ORM\Query\Expr\OrderBy;
 use Doctrine\ORM\QueryBuilder;
-use FOS\ElasticaBundle\Doctrine\ORMPagerProvider;
-use FOS\ElasticaBundle\Doctrine\RegisterListenersService;
-use FOS\ElasticaBundle\Provider\PagerfantaPager;
-use FOS\ElasticaBundle\Provider\PagerInterface;
-use FOS\ElasticaBundle\Provider\PagerProviderInterface;
-use FOS\ElasticaBundle\Tests\Unit\Mocks\DoctrineORMCustomRepositoryMock;
+use FOS\ElasticaBundleLegacy\Doctrine\ORMPagerProvider;
+use FOS\ElasticaBundleLegacy\Doctrine\RegisterListenersService;
+use FOS\ElasticaBundleLegacy\Provider\PagerfantaPager;
+use FOS\ElasticaBundleLegacy\Provider\PagerInterface;
+use FOS\ElasticaBundleLegacy\Provider\PagerProviderInterface;
+use FOS\ElasticaBundleLegacy\Tests\Unit\Mocks\DoctrineORMCustomRepositoryMock;
 use Pagerfanta\Adapter\DoctrineORMAdapter;
 use PHPUnit\Framework\TestCase;
 use Symfony\Bridge\Doctrine\ManagerRegistry;

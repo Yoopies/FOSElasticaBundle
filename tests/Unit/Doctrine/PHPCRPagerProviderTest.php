@@ -1,17 +1,17 @@
 <?php
 
-namespace FOS\ElasticaBundle\Tests\Unit\Doctrine;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Doctrine;
 
 use Doctrine\Persistence\ManagerRegistry;;
 use Doctrine\ODM\PHPCR\DocumentManager;
 use Doctrine\ODM\PHPCR\DocumentRepository;
 use Doctrine\ODM\PHPCR\Query\Builder\QueryBuilder;
-use FOS\ElasticaBundle\Doctrine\PHPCRPagerProvider;
-use FOS\ElasticaBundle\Doctrine\RegisterListenersService;
-use FOS\ElasticaBundle\Provider\PagerfantaPager;
-use FOS\ElasticaBundle\Provider\PagerInterface;
-use FOS\ElasticaBundle\Provider\PagerProviderInterface;
-use FOS\ElasticaBundle\Tests\Unit\Mocks\DoctrinePHPCRCustomRepositoryMock;
+use FOS\ElasticaBundleLegacy\Doctrine\PHPCRPagerProvider;
+use FOS\ElasticaBundleLegacy\Doctrine\RegisterListenersService;
+use FOS\ElasticaBundleLegacy\Provider\PagerfantaPager;
+use FOS\ElasticaBundleLegacy\Provider\PagerInterface;
+use FOS\ElasticaBundleLegacy\Provider\PagerProviderInterface;
+use FOS\ElasticaBundleLegacy\Tests\Unit\Mocks\DoctrinePHPCRCustomRepositoryMock;
 use Pagerfanta\Adapter\DoctrineODMPhpcrAdapter;
 use PHPUnit\Framework\TestCase;
 

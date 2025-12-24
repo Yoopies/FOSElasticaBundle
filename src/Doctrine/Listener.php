@@ -9,12 +9,12 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Doctrine;
+namespace FOS\ElasticaBundleLegacy\Doctrine;
 
 use Doctrine\Persistence\Event\LifecycleEventArgs;
-use FOS\ElasticaBundle\Persister\ObjectPersister;
-use FOS\ElasticaBundle\Persister\ObjectPersisterInterface;
-use FOS\ElasticaBundle\Provider\IndexableInterface;
+use FOS\ElasticaBundleLegacy\Persister\ObjectPersister;
+use FOS\ElasticaBundleLegacy\Persister\ObjectPersisterInterface;
+use FOS\ElasticaBundleLegacy\Provider\IndexableInterface;
 use Psr\Log\LoggerInterface;
 use Symfony\Component\PropertyAccess\PropertyAccess;
 use Symfony\Component\PropertyAccess\PropertyAccessorInterface;

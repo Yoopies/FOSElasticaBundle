@@ -9,19 +9,19 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Transformer;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Transformer;
 
 use Elastica\Document;
 use Elastica\Result;
-use FOS\ElasticaBundle\HybridResult;
-use FOS\ElasticaBundle\Transformer\ElasticaToModelTransformerCollection;
-use FOS\ElasticaBundle\Transformer\ElasticaToModelTransformerInterface;
+use FOS\ElasticaBundleLegacy\HybridResult;
+use FOS\ElasticaBundleLegacy\Transformer\ElasticaToModelTransformerCollection;
+use FOS\ElasticaBundleLegacy\Transformer\ElasticaToModelTransformerInterface;
 use PHPUnit\Framework\TestCase;
 
 class ElasticaToModelTransformerCollectionTest extends TestCase
 {
     /**
-     * @var \FOS\ElasticaBundle\Transformer\ElasticaToModelTransformerCollection
+     * @var \FOS\ElasticaBundleLegacy\Transformer\ElasticaToModelTransformerCollection
      */
     protected $collection;
     protected $transformers = [];

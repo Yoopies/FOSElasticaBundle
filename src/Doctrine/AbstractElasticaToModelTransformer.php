@@ -9,12 +9,12 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Doctrine;
+namespace FOS\ElasticaBundleLegacy\Doctrine;
 
 use Doctrine\Persistence\ManagerRegistry;
-use FOS\ElasticaBundle\HybridResult;
-use FOS\ElasticaBundle\Transformer\AbstractElasticaToModelTransformer as BaseTransformer;
-use FOS\ElasticaBundle\Transformer\HighlightableModelInterface;
+use FOS\ElasticaBundleLegacy\HybridResult;
+use FOS\ElasticaBundleLegacy\Transformer\AbstractElasticaToModelTransformer as BaseTransformer;
+use FOS\ElasticaBundleLegacy\Transformer\HighlightableModelInterface;
 
 /**
  * Maps Elastica documents with Doctrine objects

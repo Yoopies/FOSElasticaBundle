@@ -1,12 +1,12 @@
 <?php
-namespace FOS\ElasticaBundle\Doctrine;
+namespace FOS\ElasticaBundleLegacy\Doctrine;
 
 use Doctrine\ODM\MongoDB\DocumentManager;
 use Doctrine\ORM\EntityManagerInterface;
 use Doctrine\Persistence\ObjectManager;
-use FOS\ElasticaBundle\Persister\Event\Events;
-use FOS\ElasticaBundle\Persister\Event\PersistEvent;
-use FOS\ElasticaBundle\Provider\PagerInterface;
+use FOS\ElasticaBundleLegacy\Persister\Event\Events;
+use FOS\ElasticaBundleLegacy\Persister\Event\PersistEvent;
+use FOS\ElasticaBundleLegacy\Provider\PagerInterface;
 use Symfony\Component\EventDispatcher\EventDispatcherInterface;
 use Symfony\Component\EventDispatcher\LegacyEventDispatcherProxy;
 

@@ -9,12 +9,12 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Persister;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Persister;
 
 use Elastica\Type;
-use FOS\ElasticaBundle\Persister\ObjectPersister;
-use FOS\ElasticaBundle\Transformer\ModelToElasticaAutoTransformer;
-use FOS\ElasticaBundle\Tests\Unit\Mocks\ObjectPersisterPOPO as POPO;
+use FOS\ElasticaBundleLegacy\Persister\ObjectPersister;
+use FOS\ElasticaBundleLegacy\Transformer\ModelToElasticaAutoTransformer;
+use FOS\ElasticaBundleLegacy\Tests\Unit\Mocks\ObjectPersisterPOPO as POPO;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\PropertyAccess\PropertyAccess;
 

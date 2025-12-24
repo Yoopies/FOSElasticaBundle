@@ -9,7 +9,7 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Functional\app\ORM;
+namespace FOS\ElasticaBundleLegacy\Tests\Functional\app\ORM;
 
 class IndexableService
 {

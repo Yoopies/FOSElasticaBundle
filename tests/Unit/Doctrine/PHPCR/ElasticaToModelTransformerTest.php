@@ -9,11 +9,11 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Doctrine\PHPCR;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Doctrine\PHPCR;
 
 use Doctrine\Common\Collections\ArrayCollection;
 use Doctrine\Persistence\ManagerRegistry;;
-use FOS\ElasticaBundle\Doctrine\PHPCR\ElasticaToModelTransformer;
+use FOS\ElasticaBundleLegacy\Doctrine\PHPCR\ElasticaToModelTransformer;
 use Doctrine\ODM\PHPCR\DocumentManager;
 use Doctrine\ODM\PHPCR\DocumentRepository;
 use PHPUnit\Framework\TestCase;

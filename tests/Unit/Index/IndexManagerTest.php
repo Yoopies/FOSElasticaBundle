@@ -9,10 +9,10 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Index;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Index;
 
-use FOS\ElasticaBundle\Elastica\Index;
-use FOS\ElasticaBundle\Index\IndexManager;
+use FOS\ElasticaBundleLegacy\Elastica\Index;
+use FOS\ElasticaBundleLegacy\Index\IndexManager;
 use PHPUnit\Framework\TestCase;
 
 class IndexManagerTest extends TestCase

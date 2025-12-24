@@ -1,10 +1,10 @@
 <?php
 
-namespace FOS\ElasticaBundle\Tests\Unit\DependencyInjection\Compiler;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\DependencyInjection\Compiler;
 
-use FOS\ElasticaBundle\DependencyInjection\Compiler\RegisterPersistersPass;
-use FOS\ElasticaBundle\Persister\ObjectPersisterInterface;
-use FOS\ElasticaBundle\Persister\PersisterRegistry;
+use FOS\ElasticaBundleLegacy\DependencyInjection\Compiler\RegisterPersistersPass;
+use FOS\ElasticaBundleLegacy\Persister\ObjectPersisterInterface;
+use FOS\ElasticaBundleLegacy\Persister\PersisterRegistry;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface;
 use Symfony\Component\DependencyInjection\Definition;
@@ -111,7 +111,7 @@ class RegisterPersistersPassTest extends TestCase
         $container->setDefinition('a_foo_persister', $persister);
 
         $this->expectException(\InvalidArgumentException::class);
-        $this->expectExceptionMessage('Elastica persister "a_foo_persister" with class "stdClass" must implement "FOS\ElasticaBundle\Persister\ObjectPersisterInterface".');
+        $this->expectExceptionMessage('Elastica persister "a_foo_persister" with class "stdClass" must implement "FOS\ElasticaBundleLegacy\Persister\ObjectPersisterInterface".');
 
         $pass->process($container);
     }

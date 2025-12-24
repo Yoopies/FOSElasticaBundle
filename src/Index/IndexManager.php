@@ -9,9 +9,9 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Index;
+namespace FOS\ElasticaBundleLegacy\Index;
 
-use FOS\ElasticaBundle\Elastica\Index;
+use FOS\ElasticaBundleLegacy\Elastica\Index;
 
 class IndexManager
 {

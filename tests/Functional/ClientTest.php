@@ -18,7 +18,7 @@
  * with this source code in the file LICENSE.
  */
 
-namespace FOS\ElasticaBundle\Tests\Functional;
+namespace FOS\ElasticaBundleLegacy\Tests\Functional;
 
 use Elastica\Connection\Strategy\RoundRobin;
 use Elastica\Connection\Strategy\Simple;

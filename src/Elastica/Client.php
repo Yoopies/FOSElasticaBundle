@@ -9,12 +9,12 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Elastica;
+namespace FOS\ElasticaBundleLegacy\Elastica;
 
 use Elastica\Client as BaseClient;
 use Elastica\Exception\ClientException;
 use Elastica\Request;
-use FOS\ElasticaBundle\Logger\ElasticaLogger;
+use FOS\ElasticaBundleLegacy\Logger\ElasticaLogger;
 use Symfony\Component\Stopwatch\Stopwatch;
 
 /**

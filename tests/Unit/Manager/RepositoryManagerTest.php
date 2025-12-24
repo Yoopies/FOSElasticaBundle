@@ -9,11 +9,11 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Manager;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Manager;
 
-use FOS\ElasticaBundle\Finder\TransformedFinder;
-use FOS\ElasticaBundle\Manager\RepositoryManager;
-use FOS\ElasticaBundle\Repository;
+use FOS\ElasticaBundleLegacy\Finder\TransformedFinder;
+use FOS\ElasticaBundleLegacy\Manager\RepositoryManager;
+use FOS\ElasticaBundleLegacy\Repository;
 use PHPUnit\Framework\TestCase;
 
 class CustomRepository
@@ -77,7 +77,7 @@ class RepositoryManagerTest extends TestCase
         $typeName = 'index/type';
 
         $manager = new RepositoryManager();
-        $manager->addType($typeName, $finderMock, 'FOS\ElasticaBundle\Tests\MissingRepository');
+        $manager->addType($typeName, $finderMock, 'FOS\ElasticaBundleLegacy\Tests\MissingRepository');
         $manager->getRepository($typeName);
     }
 }

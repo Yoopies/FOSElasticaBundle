@@ -20,16 +20,16 @@ There is a `InPlacePagerPersister` object that is responsible for iterating over
 It also dispatches different types of events, it helps developers to hook into the persisting process.
 
 #### Removed stuff:
-* `FOS\ElasticaBundle\DependencyInjection\Compiler\RegisterProvidersPass` class was removed. As well as `fos_elastica.provider` tag.
-* `FOS\ElasticaBundle\Doctrine\AbstractProvider` class was removed.
-* `FOS\ElasticaBundle\Doctrine\SliceFetcherInterface` class was removed.
-* `FOS\ElasticaBundle\Doctrine\MongoDB\Provider` class was removed.
-* `FOS\ElasticaBundle\Doctrine\MongoDB\SliceFetcher` class was removed.
-* `FOS\ElasticaBundle\Doctrine\ORM\SliceFetcher` class was removed.
-* `FOS\ElasticaBundle\Doctrine\ORM\Provider` class was removed.
-* `FOS\ElasticaBundle\Doctrine\PHPCR\SliceFetcher` class was removed.
-* `FOS\ElasticaBundle\Doctrine\PHPCR\Provider` class was removed.
-* `FOS\ElasticaBundle\Provider\AbstractProvider` class was removed.
-* `FOS\ElasticaBundle\Provider\ProviderInterface` class was removed.
-* `FOS\ElasticaBundle\Provider\ProviderRegistry` class was removed.
-* `FOS\ElasticaBundle\Provider\ProviderRegistry` class was removed.
+* `FOS\ElasticaBundleLegacy\DependencyInjection\Compiler\RegisterProvidersPass` class was removed. As well as `fos_elastica.provider` tag.
+* `FOS\ElasticaBundleLegacy\Doctrine\AbstractProvider` class was removed.
+* `FOS\ElasticaBundleLegacy\Doctrine\SliceFetcherInterface` class was removed.
+* `FOS\ElasticaBundleLegacy\Doctrine\MongoDB\Provider` class was removed.
+* `FOS\ElasticaBundleLegacy\Doctrine\MongoDB\SliceFetcher` class was removed.
+* `FOS\ElasticaBundleLegacy\Doctrine\ORM\SliceFetcher` class was removed.
+* `FOS\ElasticaBundleLegacy\Doctrine\ORM\Provider` class was removed.
+* `FOS\ElasticaBundleLegacy\Doctrine\PHPCR\SliceFetcher` class was removed.
+* `FOS\ElasticaBundleLegacy\Doctrine\PHPCR\Provider` class was removed.
+* `FOS\ElasticaBundleLegacy\Provider\AbstractProvider` class was removed.
+* `FOS\ElasticaBundleLegacy\Provider\ProviderInterface` class was removed.
+* `FOS\ElasticaBundleLegacy\Provider\ProviderRegistry` class was removed.
+* `FOS\ElasticaBundleLegacy\Provider\ProviderRegistry` class was removed.

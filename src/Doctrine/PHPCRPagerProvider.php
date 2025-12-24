@@ -9,11 +9,11 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Doctrine;
+namespace FOS\ElasticaBundleLegacy\Doctrine;
 
 use Doctrine\Persistence\ManagerRegistry;
-use FOS\ElasticaBundle\Provider\PagerfantaPager;
-use FOS\ElasticaBundle\Provider\PagerProviderInterface;
+use FOS\ElasticaBundleLegacy\Provider\PagerfantaPager;
+use FOS\ElasticaBundleLegacy\Provider\PagerProviderInterface;
 use Pagerfanta\Adapter\DoctrineODMPhpcrAdapter;
 use Pagerfanta\Pagerfanta;
 

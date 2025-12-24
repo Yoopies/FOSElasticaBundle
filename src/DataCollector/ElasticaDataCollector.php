@@ -9,9 +9,9 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\DataCollector;
+namespace FOS\ElasticaBundleLegacy\DataCollector;
 
-use FOS\ElasticaBundle\Logger\ElasticaLogger;
+use FOS\ElasticaBundleLegacy\Logger\ElasticaLogger;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\HttpKernel\DataCollector\DataCollector;

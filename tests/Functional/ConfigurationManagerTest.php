@@ -18,9 +18,9 @@
  * with this source code in the file LICENSE.
  */
 
-namespace FOS\ElasticaBundle\Tests\Functional;
+namespace FOS\ElasticaBundleLegacy\Tests\Functional;
 
-use FOS\ElasticaBundle\Configuration\TypeConfig;
+use FOS\ElasticaBundleLegacy\Configuration\TypeConfig;
 
 /**
  * @group functional
@@ -41,7 +41,7 @@ class ConfigurationManagerTest extends WebTestCase
     }
 
     /**
-     * @return \FOS\ElasticaBundle\Configuration\ConfigManager
+     * @return \FOS\ElasticaBundleLegacy\Configuration\ConfigManager
      */
     private function getManager()
     {

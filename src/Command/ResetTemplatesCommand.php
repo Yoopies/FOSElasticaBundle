@@ -9,9 +9,9 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Command;
+namespace FOS\ElasticaBundleLegacy\Command;
 
-use FOS\ElasticaBundle\Index\TemplateResetter;
+use FOS\ElasticaBundleLegacy\Index\TemplateResetter;
 use Symfony\Component\Console\Command\Command;
 use Symfony\Component\Console\Input\InputInterface;
 use Symfony\Component\Console\Input\InputOption;

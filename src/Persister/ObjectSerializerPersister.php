@@ -9,11 +9,11 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Persister;
+namespace FOS\ElasticaBundleLegacy\Persister;
 
 use Elastica\Document;
 use Elastica\Type;
-use FOS\ElasticaBundle\Transformer\ModelToElasticaTransformerInterface;
+use FOS\ElasticaBundleLegacy\Transformer\ModelToElasticaTransformerInterface;
 
 /**
  * Inserts, replaces and deletes single objects in an elastica type, making use

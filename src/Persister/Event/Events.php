@@ -1,5 +1,5 @@
 <?php
-namespace FOS\ElasticaBundle\Persister\Event;
+namespace FOS\ElasticaBundleLegacy\Persister\Event;
 
 final class Events
 {

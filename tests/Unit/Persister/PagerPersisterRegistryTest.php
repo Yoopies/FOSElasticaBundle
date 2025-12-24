@@ -9,7 +9,7 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Persister;
+namespace FOS\ElasticaBundleLegacy\Persister;
 
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\DependencyInjection\Container;
@@ -61,7 +61,7 @@ class PagerPersisterRegistryTest extends TestCase
         $registry->setContainer($container);
 
         $this->expectException(\LogicException::class);
-        $this->expectExceptionMessage('The pager provider service "the_service_id" must implement "FOS\ElasticaBundle\Persister\PagerPersisterInterface" interface but it is an instance of "stdClass" class.');
+        $this->expectExceptionMessage('The pager provider service "the_service_id" must implement "FOS\ElasticaBundleLegacy\Persister\PagerPersisterInterface" interface but it is an instance of "stdClass" class.');
         $registry->getPagerPersister('the_name');
     }
 

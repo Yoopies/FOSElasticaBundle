@@ -1,10 +1,10 @@
 <?php
 
-namespace FOS\ElasticaBundle\Tests\Unit\Configuration\Source;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Configuration\Source;
 
-use FOS\ElasticaBundle\Configuration\IndexTemplateConfig;
-use FOS\ElasticaBundle\Configuration\Source\TemplateContainerSource;
-use FOS\ElasticaBundle\Configuration\TypeConfig;
+use FOS\ElasticaBundleLegacy\Configuration\IndexTemplateConfig;
+use FOS\ElasticaBundleLegacy\Configuration\Source\TemplateContainerSource;
+use FOS\ElasticaBundleLegacy\Configuration\TypeConfig;
 use PHPUnit\Framework\TestCase;
 
 /**

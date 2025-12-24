@@ -9,9 +9,9 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Resetter\DependencyInjection;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Resetter\DependencyInjection;
 
-use FOS\ElasticaBundle\DependencyInjection\Configuration;
+use FOS\ElasticaBundleLegacy\DependencyInjection\Configuration;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\Config\Definition\Processor;
 

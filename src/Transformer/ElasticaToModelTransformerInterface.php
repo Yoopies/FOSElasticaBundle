@@ -9,7 +9,7 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Transformer;
+namespace FOS\ElasticaBundleLegacy\Transformer;
 
 /**
  * Maps Elastica documents with model objects.

@@ -9,11 +9,11 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Event;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Event;
 
-use FOS\ElasticaBundle\Paginator\HybridPartialResults;
+use FOS\ElasticaBundleLegacy\Paginator\HybridPartialResults;
 use Elastica\ResultSet;
-use FOS\ElasticaBundle\Tests\Unit\UnitTestHelper;
+use FOS\ElasticaBundleLegacy\Tests\Unit\UnitTestHelper;
 
 class HybridPartialResultsTest extends UnitTestHelper
 {

@@ -9,10 +9,10 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit;
 
-use FOS\ElasticaBundle\Finder\TransformedFinder;
-use FOS\ElasticaBundle\Repository;
+use FOS\ElasticaBundleLegacy\Finder\TransformedFinder;
+use FOS\ElasticaBundleLegacy\Repository;
 use PHPUnit\Framework\TestCase;
 
 /**

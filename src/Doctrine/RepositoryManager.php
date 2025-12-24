@@ -9,11 +9,11 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Doctrine;
+namespace FOS\ElasticaBundleLegacy\Doctrine;
 
 use Doctrine\Persistence\ManagerRegistry;
-use FOS\ElasticaBundle\Finder\FinderInterface;
-use FOS\ElasticaBundle\Manager\RepositoryManagerInterface;
+use FOS\ElasticaBundleLegacy\Finder\FinderInterface;
+use FOS\ElasticaBundleLegacy\Manager\RepositoryManagerInterface;
 
 /**
  * @author Richard Miller <info@limethinking.co.uk>

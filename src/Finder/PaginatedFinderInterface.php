@@ -9,10 +9,10 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Finder;
+namespace FOS\ElasticaBundleLegacy\Finder;
 
 use Elastica\Query;
-use FOS\ElasticaBundle\Paginator\PaginatorAdapterInterface;
+use FOS\ElasticaBundleLegacy\Paginator\PaginatorAdapterInterface;
 use Pagerfanta\Pagerfanta;
 
 interface PaginatedFinderInterface extends FinderInterface

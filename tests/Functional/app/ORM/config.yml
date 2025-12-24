@@ -14,7 +14,7 @@ services:
         alias: fos_elastica.indexable
         public: true
     indexable_service:
-        class: FOS\ElasticaBundle\Tests\Functional\app\ORM\IndexableService
+        class: FOS\ElasticaBundleLegacy\Tests\Functional\app\ORM\IndexableService
         public: false
 
 fos_elastica:
@@ -36,7 +36,7 @@ fos_elastica:
                         coll: ~
                     persistence:
                         driver: orm
-                        model: FOS\ElasticaBundle\Tests\Functional\TypeObj
+                        model: FOS\ElasticaBundleLegacy\Tests\Functional\TypeObj
                         listener: ~
                         provider:
                             debug_logging: true
@@ -46,7 +46,7 @@ fos_elastica:
                         field1: ~
                     persistence:
                         driver: orm
-                        model: FOS\ElasticaBundle\Tests\Functional\TypeObj
+                        model: FOS\ElasticaBundleLegacy\Tests\Functional\TypeObj
                         listener: ~
                     indexable_callback: [ "@indexable_service", 'isIndexable' ]
                 type3:
@@ -54,7 +54,7 @@ fos_elastica:
                         field1: ~
                     persistence:
                         driver: orm
-                        model: FOS\ElasticaBundle\Tests\Functional\TypeObj
+                        model: FOS\ElasticaBundleLegacy\Tests\Functional\TypeObj
                         finder: ~
                         provider: ~
                         listener: ~
@@ -64,15 +64,15 @@ fos_elastica:
                         field1: ~
                     persistence:
                         driver: orm
-                        model: FOS\ElasticaBundle\Tests\Functional\TypeObj
+                        model: FOS\ElasticaBundleLegacy\Tests\Functional\TypeObj
                         finder: ~
                         provider: ~
                         listener: ~
-                    indexable_callback: [ 'FOS\ElasticaBundle\Tests\Functional\app\ORM\IndexableService', 'isntIndexable' ]
+                    indexable_callback: [ 'FOS\ElasticaBundleLegacy\Tests\Functional\app\ORM\IndexableService', 'isntIndexable' ]
                 property_paths_type:
                     persistence:
                         driver: orm
-                        model: FOS\ElasticaBundle\Tests\Functional\TypeObj
+                        model: FOS\ElasticaBundleLegacy\Tests\Functional\TypeObj
                         provider: ~
                     properties:
                         field1:
@@ -87,8 +87,8 @@ fos_elastica:
                         coll: ~
                     persistence:
                         driver: orm
-                        model: FOS\ElasticaBundle\Tests\Functional\TypeObject
-                        repository: FOS\ElasticaBundle\Tests\Functional\TypeObjectRepository
+                        model: FOS\ElasticaBundleLegacy\Tests\Functional\TypeObject
+                        repository: FOS\ElasticaBundleLegacy\Tests\Functional\TypeObjectRepository
                         finder: ~
                         provider: ~
         second_index:
@@ -100,6 +100,6 @@ fos_elastica:
                         coll: ~
                     persistence:
                         driver: orm
-                        model: FOS\ElasticaBundle\Tests\Functional\TypeObj
+                        model: FOS\ElasticaBundleLegacy\Tests\Functional\TypeObj
                         listener: ~
                     indexable_callback: 'object.isIndexable() && !object.isntIndexable()'

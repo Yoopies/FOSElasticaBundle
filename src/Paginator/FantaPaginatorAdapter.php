@@ -9,7 +9,7 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Paginator;
+namespace FOS\ElasticaBundleLegacy\Paginator;
 
 use Pagerfanta\Adapter\AdapterInterface;
 
@@ -18,7 +18,7 @@ class FantaPaginatorAdapter implements AdapterInterface
     private $adapter;
 
     /**
-     * @param \FOS\ElasticaBundle\Paginator\PaginatorAdapterInterface $adapter
+     * @param \FOS\ElasticaBundleLegacy\Paginator\PaginatorAdapterInterface $adapter
      */
     public function __construct(PaginatorAdapterInterface $adapter)
     {

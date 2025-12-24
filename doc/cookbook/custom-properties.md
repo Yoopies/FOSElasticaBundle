@@ -5,7 +5,7 @@ object into an Elastica document which allows you to set custom properties on th
 document for indexing.
 
 Set up an event listener or subscriber for 
-`FOS\ElasticaBundle\Event\TransformEvent::POST_TRANSFORM` to be able to inject your own
+`FOS\ElasticaBundleLegacy\Event\TransformEvent::POST_TRANSFORM` to be able to inject your own
 parameters.
 
 ```php
@@ -13,7 +13,7 @@ parameters.
 namespace AcmeBundle\EventListener;
 
 use Symfony\Component\EventDispatcher\EventSubscriberInterface;
-use FOS\ElasticaBundle\Event\TransformEvent;
+use FOS\ElasticaBundleLegacy\Event\TransformEvent;
 
 class CustomPropertyListener implements EventSubscriberInterface
 {

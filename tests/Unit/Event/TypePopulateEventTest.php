@@ -9,9 +9,9 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Event;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Event;
 
-use FOS\ElasticaBundle\Event\TypePopulateEvent;
+use FOS\ElasticaBundleLegacy\Event\TypePopulateEvent;
 use PHPUnit\Framework\TestCase;
 
 class TypePopulateEventTest extends TestCase

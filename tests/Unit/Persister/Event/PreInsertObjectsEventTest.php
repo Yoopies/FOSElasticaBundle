@@ -1,10 +1,10 @@
 <?php
-namespace FOS\ElasticaBundle\Tests\Unit\Persister\Event;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Persister\Event;
 
-use FOS\ElasticaBundle\Persister\Event\PersistEvent;
-use FOS\ElasticaBundle\Persister\Event\PreInsertObjectsEvent;
-use FOS\ElasticaBundle\Persister\ObjectPersisterInterface;
-use FOS\ElasticaBundle\Provider\PagerInterface;
+use FOS\ElasticaBundleLegacy\Persister\Event\PersistEvent;
+use FOS\ElasticaBundleLegacy\Persister\Event\PreInsertObjectsEvent;
+use FOS\ElasticaBundleLegacy\Persister\ObjectPersisterInterface;
+use FOS\ElasticaBundleLegacy\Provider\PagerInterface;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\EventDispatcher\Event;
 

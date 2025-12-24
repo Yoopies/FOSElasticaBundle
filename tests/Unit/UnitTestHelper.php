@@ -9,9 +9,9 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit;
 
-use FOS\ElasticaBundle\Transformer\ElasticaToModelTransformerInterface;
+use FOS\ElasticaBundleLegacy\Transformer\ElasticaToModelTransformerInterface;
 use Elastica\SearchableInterface;
 use Elastica\ResultSet;
 use PHPUnit\Framework\TestCase;

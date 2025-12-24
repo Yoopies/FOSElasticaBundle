@@ -9,10 +9,10 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit;
 
 use Elastica\Result;
-use FOS\ElasticaBundle\HybridResult;
+use FOS\ElasticaBundleLegacy\HybridResult;
 use PHPUnit\Framework\TestCase;
 
 class HybridResultTest extends TestCase

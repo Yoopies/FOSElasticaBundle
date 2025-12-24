@@ -9,11 +9,11 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Command;
+namespace FOS\ElasticaBundleLegacy\Command;
 
 use Elastica\Query;
 use Elastica\Result;
-use FOS\ElasticaBundle\Index\IndexManager;
+use FOS\ElasticaBundleLegacy\Index\IndexManager;
 use Symfony\Component\Console\Command\Command;
 use Symfony\Component\Console\Input\InputArgument;
 use Symfony\Component\Console\Input\InputInterface;

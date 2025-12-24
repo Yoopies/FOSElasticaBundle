@@ -18,7 +18,7 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Configuration;
+namespace FOS\ElasticaBundleLegacy\Configuration;
 
 class IndexConfig implements IndexConfigInterface
 {

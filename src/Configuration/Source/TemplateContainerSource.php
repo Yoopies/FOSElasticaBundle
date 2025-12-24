@@ -9,10 +9,10 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Configuration\Source;
+namespace FOS\ElasticaBundleLegacy\Configuration\Source;
 
-use FOS\ElasticaBundle\Configuration\IndexTemplateConfig;
-use FOS\ElasticaBundle\Configuration\TypeConfig;
+use FOS\ElasticaBundleLegacy\Configuration\IndexTemplateConfig;
+use FOS\ElasticaBundleLegacy\Configuration\TypeConfig;
 
 /**
  * Returns index and type configuration from the container.

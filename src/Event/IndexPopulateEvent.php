@@ -9,7 +9,7 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Event;
+namespace FOS\ElasticaBundleLegacy\Event;
 
 /**
  * Index Populate Event.
@@ -19,12 +19,12 @@ namespace FOS\ElasticaBundle\Event;
 class IndexPopulateEvent extends IndexEvent
 {
     /**
-     * @Event("FOS\ElasticaBundle\Event\IndexPopulateEvent")
+     * @Event("FOS\ElasticaBundleLegacy\Event\IndexPopulateEvent")
      */
     const PRE_INDEX_POPULATE = 'elastica.index.index_pre_populate';
 
     /**
-     * @Event("FOS\ElasticaBundle\Event\IndexPopulateEvent")
+     * @Event("FOS\ElasticaBundleLegacy\Event\IndexPopulateEvent")
      */
     const POST_INDEX_POPULATE = 'elastica.index.index_post_populate';
 

@@ -9,14 +9,14 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Index;
+namespace FOS\ElasticaBundleLegacy\Index;
 
 use Elastica\Client;
 use Elastica\Exception\ExceptionInterface;
 use Elastica\Request;
-use FOS\ElasticaBundle\Configuration\IndexConfig;
-use FOS\ElasticaBundle\Elastica\Index;
-use FOS\ElasticaBundle\Exception\AliasIsIndexException;
+use FOS\ElasticaBundleLegacy\Configuration\IndexConfig;
+use FOS\ElasticaBundleLegacy\Elastica\Index;
+use FOS\ElasticaBundleLegacy\Exception\AliasIsIndexException;
 
 class AliasProcessor
 {

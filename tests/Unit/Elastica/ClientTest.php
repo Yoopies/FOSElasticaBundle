@@ -9,7 +9,7 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Client;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Client;
 
 use Elastica\Client as BaseClient;
 use Elastica\Connection;
@@ -17,8 +17,8 @@ use Elastica\JSON;
 use Elastica\Request;
 use Elastica\Response;
 use Elastica\Transport\NullTransport;
-use FOS\ElasticaBundle\Elastica\Client;
-use FOS\ElasticaBundle\Logger\ElasticaLogger;
+use FOS\ElasticaBundleLegacy\Elastica\Client;
+use FOS\ElasticaBundleLegacy\Logger\ElasticaLogger;
 use PHPUnit\Framework\TestCase;
 use Elastica\Exception\ClientException;
 

@@ -1,15 +1,15 @@
 ##### Custom Repositories
 
 As well as the default repository you can create a custom repository for an entity and add
-methods for particular searches. These need to extend `FOS\ElasticaBundle\Repository` to have
+methods for particular searches. These need to extend `FOS\ElasticaBundleLegacy\Repository` to have
 access to the finder:
 
 ```php
 <?php
 
-namespace Acme\ElasticaBundle\SearchRepository;
+namespace Acme\ElasticaBundleLegacy\SearchRepository;
 
-use FOS\ElasticaBundle\Repository;
+use FOS\ElasticaBundleLegacy\Repository;
 
 class UserRepository extends Repository
 {
@@ -39,16 +39,16 @@ fos_elastica:
                         model: Application\UserBundle\Entity\User
                         provider: ~
                         finder: ~
-                        repository: Acme\ElasticaBundle\SearchRepository\UserRepository
+                        repository: Acme\ElasticaBundleLegacy\SearchRepository\UserRepository
 ```
 
 Then the custom queries will be available when using the repository returned from the manager:
 
 ```php
-/** var FOS\ElasticaBundle\Manager\RepositoryManager */
+/** var FOS\ElasticaBundleLegacy\Manager\RepositoryManager */
 $repositoryManager = $container->get('fos_elastica.manager');
 
-/** var FOS\ElasticaBundle\Repository */
+/** var FOS\ElasticaBundleLegacy\Repository */
 $repository = $repositoryManager->getRepository('UserBundle:User');
 
 /** var array of Acme\UserBundle\Entity\User */

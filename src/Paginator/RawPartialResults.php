@@ -9,7 +9,7 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Paginator;
+namespace FOS\ElasticaBundleLegacy\Paginator;
 
 use Elastica\Result;
 use Elastica\ResultSet;

@@ -10,7 +10,7 @@
  */
 
 use Doctrine\Bundle\DoctrineBundle\DoctrineBundle;
-use FOS\ElasticaBundle\FOSElasticaBundle;
+use FOS\ElasticaBundleLegacy\FOSElasticaBundle;
 use JMS\SerializerBundle\JMSSerializerBundle;
 use Symfony\Bundle\FrameworkBundle\FrameworkBundle;
 

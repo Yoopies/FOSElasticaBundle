@@ -9,11 +9,11 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Event;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Event;
 
-use FOS\ElasticaBundle\EventListener\PopulateListener;
-use FOS\ElasticaBundle\Event\IndexPopulateEvent;
-use FOS\ElasticaBundle\Index\Resetter;
+use FOS\ElasticaBundleLegacy\EventListener\PopulateListener;
+use FOS\ElasticaBundleLegacy\Event\IndexPopulateEvent;
+use FOS\ElasticaBundleLegacy\Index\Resetter;
 use PHPUnit\Framework\TestCase;
 
 class PopulateListenerTest extends TestCase

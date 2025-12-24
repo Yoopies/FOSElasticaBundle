@@ -9,15 +9,15 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Command;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Command;
 
-use FOS\ElasticaBundle\Command\CreateCommand;
-use FOS\ElasticaBundle\Configuration\ConfigManager;
-use FOS\ElasticaBundle\Configuration\IndexConfig;
-use FOS\ElasticaBundle\Elastica\Index;
-use FOS\ElasticaBundle\Index\AliasProcessor;
-use FOS\ElasticaBundle\Index\IndexManager;
-use FOS\ElasticaBundle\Index\MappingBuilder;
+use FOS\ElasticaBundleLegacy\Command\CreateCommand;
+use FOS\ElasticaBundleLegacy\Configuration\ConfigManager;
+use FOS\ElasticaBundleLegacy\Configuration\IndexConfig;
+use FOS\ElasticaBundleLegacy\Elastica\Index;
+use FOS\ElasticaBundleLegacy\Index\AliasProcessor;
+use FOS\ElasticaBundleLegacy\Index\IndexManager;
+use FOS\ElasticaBundleLegacy\Index\MappingBuilder;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\Console\Input\InputInterface;
 use Symfony\Component\Console\Output\OutputInterface;

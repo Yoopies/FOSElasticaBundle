@@ -42,10 +42,10 @@
         "enqueue/elastica-bundle": "The bundle adds extra features to FOSElasticaBundle bundle. Aimed to improve performance."
     },
     "autoload": {
-        "psr-4": { "FOS\\ElasticaBundle\\": "src/" }
+        "psr-4": { "FOS\\ElasticaBundleLegacy\\": "src/" }
     },
     "autoload-dev": {
-        "psr-4": { "FOS\\ElasticaBundle\\Tests\\": "tests/" }
+        "psr-4": { "FOS\\ElasticaBundleLegacy\\Tests\\": "tests/" }
     },
     "extra": {
         "branch-alias": {

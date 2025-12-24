@@ -7,25 +7,25 @@
     <services>
         <defaults public="false" />
 
-        <service id="fos_elastica.pager_provider.prototype.phpcr" class="FOS\ElasticaBundle\Doctrine\PHPCRPagerProvider" public="true" abstract="true">
+        <service id="fos_elastica.pager_provider.prototype.phpcr" class="FOS\ElasticaBundleLegacy\Doctrine\PHPCRPagerProvider" public="true" abstract="true">
             <argument type="service" id="doctrine_phpcr" /> <!-- manager registry -->
             <argument type="service" id="fos_elastica.doctrine.register_listeners" />
             <argument /> <!-- model -->
             <argument type="collection" /> <!-- options -->
         </service>
 
-        <service id="fos_elastica.doctrine.register_listeners" class="FOS\ElasticaBundle\Doctrine\RegisterListenersService">
+        <service id="fos_elastica.doctrine.register_listeners" class="FOS\ElasticaBundleLegacy\Doctrine\RegisterListenersService">
             <argument type="service" id="event_dispatcher"/>
         </service>
 
-        <service id="fos_elastica.listener.prototype.phpcr" class="FOS\ElasticaBundle\Doctrine\Listener" abstract="true">
+        <service id="fos_elastica.listener.prototype.phpcr" class="FOS\ElasticaBundleLegacy\Doctrine\Listener" abstract="true">
             <argument /> <!-- object persister -->
             <argument type="service" id="fos_elastica.indexable" />
             <argument type="collection" /> <!-- configuration -->
             <argument>null</argument> <!-- logger -->
         </service>
 
-        <service id="fos_elastica.elastica_to_model_transformer.prototype.phpcr" class="FOS\ElasticaBundle\Doctrine\PHPCR\ElasticaToModelTransformer" abstract="true">
+        <service id="fos_elastica.elastica_to_model_transformer.prototype.phpcr" class="FOS\ElasticaBundleLegacy\Doctrine\PHPCR\ElasticaToModelTransformer" abstract="true">
             <argument type="service" id="doctrine_phpcr" />
             <argument /> <!-- model -->
             <argument type="collection" /> <!-- options -->
@@ -34,7 +34,7 @@
             </call>
         </service>
 
-        <service id="fos_elastica.manager.phpcr" class="FOS\ElasticaBundle\Doctrine\RepositoryManager" public="true">
+        <service id="fos_elastica.manager.phpcr" class="FOS\ElasticaBundleLegacy\Doctrine\RepositoryManager" public="true">
             <argument type="service" id="doctrine_phpcr" />
             <argument type="service" id="fos_elastica.repository_manager" />
         </service>

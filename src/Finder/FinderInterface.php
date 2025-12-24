@@ -9,7 +9,7 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Finder;
+namespace FOS\ElasticaBundleLegacy\Finder;
 
 interface FinderInterface
 {

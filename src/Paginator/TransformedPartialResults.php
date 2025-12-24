@@ -9,10 +9,10 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Paginator;
+namespace FOS\ElasticaBundleLegacy\Paginator;
 
 use Elastica\ResultSet;
-use FOS\ElasticaBundle\Transformer\ElasticaToModelTransformerInterface;
+use FOS\ElasticaBundleLegacy\Transformer\ElasticaToModelTransformerInterface;
 
 /**
  * Partial transformed result set.
@@ -23,7 +23,7 @@ class TransformedPartialResults extends RawPartialResults
 
     /**
      * @param ResultSet                                                           $resultSet
-     * @param \FOS\ElasticaBundle\Transformer\ElasticaToModelTransformerInterface $transformer
+     * @param \FOS\ElasticaBundleLegacy\Transformer\ElasticaToModelTransformerInterface $transformer
      */
     public function __construct(ResultSet $resultSet, ElasticaToModelTransformerInterface $transformer)
     {

@@ -1,5 +1,5 @@
 <?php
-namespace FOS\ElasticaBundle\Index;
+namespace FOS\ElasticaBundleLegacy\Index;
 
 /**
  * Interface Resetter interface

@@ -9,10 +9,10 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Transformer;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Transformer;
 
 use Elastica\Document;
-use FOS\ElasticaBundle\Transformer\ModelToElasticaIdentifierTransformer;
+use FOS\ElasticaBundleLegacy\Transformer\ModelToElasticaIdentifierTransformer;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\PropertyAccess\PropertyAccess;
 

@@ -9,7 +9,7 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Provider;
+namespace FOS\ElasticaBundleLegacy\Provider;
 
 interface IndexableInterface
 {

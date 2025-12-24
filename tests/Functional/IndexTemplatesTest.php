@@ -1,12 +1,12 @@
 <?php
 
-namespace FOS\ElasticaBundle\Tests\Functional;
+namespace FOS\ElasticaBundleLegacy\Tests\Functional;
 
-use FOS\ElasticaBundle\Configuration\ConfigManager;
-use FOS\ElasticaBundle\Elastica\IndexTemplate;
+use FOS\ElasticaBundleLegacy\Configuration\ConfigManager;
+use FOS\ElasticaBundleLegacy\Elastica\IndexTemplate;
 use Elastica\IndexTemplate as OriginalIndexTemplate;
-use FOS\ElasticaBundle\Index\IndexTemplateManager;
-use FOS\ElasticaBundle\Index\TemplateResetter;
+use FOS\ElasticaBundleLegacy\Index\IndexTemplateManager;
+use FOS\ElasticaBundleLegacy\Index\TemplateResetter;
 
 /**
  * Class Index templates test

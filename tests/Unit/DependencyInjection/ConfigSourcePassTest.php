@@ -1,8 +1,8 @@
 <?php
 
-namespace FOS\ElasticaBundle\Tests\Unit\DependencyInjection;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\DependencyInjection;
 
-use FOS\ElasticaBundle\DependencyInjection\Compiler\ConfigSourcePass;
+use FOS\ElasticaBundleLegacy\DependencyInjection\Compiler\ConfigSourcePass;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\DependencyInjection\ContainerBuilder;
 use Symfony\Component\DependencyInjection\Definition;

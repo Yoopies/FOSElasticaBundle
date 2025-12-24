@@ -9,11 +9,11 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Event;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Event;
 
-use FOS\ElasticaBundle\Paginator\FantaPaginatorAdapter;
-use FOS\ElasticaBundle\Paginator\PaginatorAdapterInterface;
-use FOS\ElasticaBundle\Paginator\PartialResultsInterface;
+use FOS\ElasticaBundleLegacy\Paginator\FantaPaginatorAdapter;
+use FOS\ElasticaBundleLegacy\Paginator\PaginatorAdapterInterface;
+use FOS\ElasticaBundleLegacy\Paginator\PartialResultsInterface;
 use PHPUnit\Framework\TestCase;
 
 class FantaPaginatorAdapterTest extends TestCase

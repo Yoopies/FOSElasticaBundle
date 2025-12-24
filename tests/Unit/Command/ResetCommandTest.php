@@ -9,11 +9,11 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Command;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Command;
 
-use FOS\ElasticaBundle\Command\ResetCommand;
-use FOS\ElasticaBundle\Index\IndexManager;
-use FOS\ElasticaBundle\Index\Resetter;
+use FOS\ElasticaBundleLegacy\Command\ResetCommand;
+use FOS\ElasticaBundleLegacy\Index\IndexManager;
+use FOS\ElasticaBundleLegacy\Index\Resetter;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\Console\Input\ArrayInput;
 use Symfony\Component\Console\Output\NullOutput;

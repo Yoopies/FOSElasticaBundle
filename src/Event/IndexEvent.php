@@ -9,7 +9,7 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Event;
+namespace FOS\ElasticaBundleLegacy\Event;
 
 use Symfony\Component\EventDispatcher\Event;
 

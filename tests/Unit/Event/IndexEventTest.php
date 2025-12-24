@@ -9,9 +9,9 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Event;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Event;
 
-use FOS\ElasticaBundle\Event\IndexEvent;
+use FOS\ElasticaBundleLegacy\Event\IndexEvent;
 use PHPUnit\Framework\TestCase;
 
 class IndexEventTest extends TestCase

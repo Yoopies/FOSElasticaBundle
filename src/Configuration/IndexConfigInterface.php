@@ -1,6 +1,6 @@
 <?php
 
-namespace FOS\ElasticaBundle\Configuration;
+namespace FOS\ElasticaBundleLegacy\Configuration;
 
 /**
  * Interface Index config interface
@@ -34,7 +34,7 @@ interface IndexConfigInterface
     public function getType($typeName);
 
     /**
-     * @return \FOS\ElasticaBundle\Configuration\TypeConfig[]
+     * @return \FOS\ElasticaBundleLegacy\Configuration\TypeConfig[]
      */
     public function getTypes();
 }

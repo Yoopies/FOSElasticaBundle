@@ -13,14 +13,14 @@ services:
             - { name: fos_elastica.pager_provider, index: app, type: user }
 ```
 
-Its class must implement `FOS\ElasticaBundle\Provider\PagerProviderInterface`.
+Its class must implement `FOS\ElasticaBundleLegacy\Provider\PagerProviderInterface`.
 
 ```php
 <?php
 namespace Acme\UserBundle\Provider;
 
-use FOS\ElasticaBundle\Provider\PagerProviderInterface;
-use FOS\ElasticaBundle\Provider\PagerfantaPager;
+use FOS\ElasticaBundleLegacy\Provider\PagerProviderInterface;
+use FOS\ElasticaBundleLegacy\Provider\PagerfantaPager;
 use Pagerfanta\Pagerfanta;
 use Pagerfanta\Adapter\ArrayAdapter;
 

@@ -9,11 +9,11 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\DataCollector;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\DataCollector;
 
-use FOS\ElasticaBundle\DataCollector\ElasticaDataCollector;
-use FOS\ElasticaBundle\Logger\ElasticaLogger;
-use FOS\ElasticaBundle\Tests\Unit\UnitTestHelper;
+use FOS\ElasticaBundleLegacy\DataCollector\ElasticaDataCollector;
+use FOS\ElasticaBundleLegacy\Logger\ElasticaLogger;
+use FOS\ElasticaBundleLegacy\Tests\Unit\UnitTestHelper;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
 

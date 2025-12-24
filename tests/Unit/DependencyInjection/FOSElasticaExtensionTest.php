@@ -9,16 +9,16 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\DependencyInjection;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\DependencyInjection;
 
-use FOS\ElasticaBundle\DependencyInjection\FOSElasticaExtension;
-use FOS\ElasticaBundle\Doctrine\RegisterListenersService;
-use FOS\ElasticaBundle\Doctrine\MongoDBPagerProvider;
-use FOS\ElasticaBundle\Doctrine\ORMPagerProvider;
-use FOS\ElasticaBundle\Doctrine\PHPCRPagerProvider;
-use FOS\ElasticaBundle\Persister\InPlacePagerPersister;
-use FOS\ElasticaBundle\Persister\Listener\FilterObjectsListener;
-use FOS\ElasticaBundle\Persister\PagerPersisterRegistry;
+use FOS\ElasticaBundleLegacy\DependencyInjection\FOSElasticaExtension;
+use FOS\ElasticaBundleLegacy\Doctrine\RegisterListenersService;
+use FOS\ElasticaBundleLegacy\Doctrine\MongoDBPagerProvider;
+use FOS\ElasticaBundleLegacy\Doctrine\ORMPagerProvider;
+use FOS\ElasticaBundleLegacy\Doctrine\PHPCRPagerProvider;
+use FOS\ElasticaBundleLegacy\Persister\InPlacePagerPersister;
+use FOS\ElasticaBundleLegacy\Persister\Listener\FilterObjectsListener;
+use FOS\ElasticaBundleLegacy\Persister\PagerPersisterRegistry;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\DependencyInjection\ChildDefinition;
 use Symfony\Component\DependencyInjection\ContainerBuilder;

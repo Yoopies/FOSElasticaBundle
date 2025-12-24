@@ -1,10 +1,10 @@
 <?php
-namespace FOS\ElasticaBundle\Index;
+namespace FOS\ElasticaBundleLegacy\Index;
 
-use FOS\ElasticaBundle\Configuration\ManagerInterface;
+use FOS\ElasticaBundleLegacy\Configuration\ManagerInterface;
 use Elastica\Client;
 use Elastica\Request;
-use FOS\ElasticaBundle\Configuration\IndexTemplateConfig;
+use FOS\ElasticaBundleLegacy\Configuration\IndexTemplateConfig;
 
 /**
  * Class Template resetter

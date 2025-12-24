@@ -9,7 +9,7 @@
  * file that was distributed with this source code.
  */
 
-use FOS\ElasticaBundle\FOSElasticaBundle;
+use FOS\ElasticaBundleLegacy\FOSElasticaBundle;
 use Symfony\Bundle\FrameworkBundle\FrameworkBundle;
 use Symfony\Bundle\TwigBundle\TwigBundle;
 

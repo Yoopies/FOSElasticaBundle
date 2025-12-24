@@ -9,14 +9,14 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Index;
+namespace FOS\ElasticaBundleLegacy\Index;
 
 use Elastica\Exception\ResponseException;
 use Elastica\Type\Mapping;
-use FOS\ElasticaBundle\Configuration\ManagerInterface;
+use FOS\ElasticaBundleLegacy\Configuration\ManagerInterface;
 use Elastica\Client;
-use FOS\ElasticaBundle\Event\IndexResetEvent;
-use FOS\ElasticaBundle\Event\TypeResetEvent;
+use FOS\ElasticaBundleLegacy\Event\IndexResetEvent;
+use FOS\ElasticaBundleLegacy\Event\TypeResetEvent;
 use Symfony\Component\EventDispatcher\EventDispatcherInterface;
 use Symfony\Component\EventDispatcher\LegacyEventDispatcherProxy;
 
@@ -171,7 +171,7 @@ class Resetter implements ResetterInterface
      * @param string $indexName
      * @param bool   $delete    Delete or close index
      *
-     * @throws \FOS\ElasticaBundle\Exception\AliasIsIndexException
+     * @throws \FOS\ElasticaBundleLegacy\Exception\AliasIsIndexException
      */
     public function switchIndexAlias($indexName, $delete = true)
     {

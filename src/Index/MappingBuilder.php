@@ -9,11 +9,11 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Index;
+namespace FOS\ElasticaBundleLegacy\Index;
 
-use FOS\ElasticaBundle\Configuration\IndexConfigInterface;
-use FOS\ElasticaBundle\Configuration\IndexTemplateConfig;
-use FOS\ElasticaBundle\Configuration\TypeConfig;
+use FOS\ElasticaBundleLegacy\Configuration\IndexConfigInterface;
+use FOS\ElasticaBundleLegacy\Configuration\IndexTemplateConfig;
+use FOS\ElasticaBundleLegacy\Configuration\TypeConfig;
 
 class MappingBuilder
 {

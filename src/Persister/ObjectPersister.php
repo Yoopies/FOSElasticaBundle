@@ -9,12 +9,12 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Persister;
+namespace FOS\ElasticaBundleLegacy\Persister;
 
 use Elastica\Document;
 use Elastica\Exception\BulkException;
 use Elastica\Type;
-use FOS\ElasticaBundle\Transformer\ModelToElasticaTransformerInterface;
+use FOS\ElasticaBundleLegacy\Transformer\ModelToElasticaTransformerInterface;
 use Psr\Log\LoggerInterface;
 
 /**

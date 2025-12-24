@@ -9,10 +9,10 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Manager;
+namespace FOS\ElasticaBundleLegacy\Manager;
 
-use FOS\ElasticaBundle\Finder\FinderInterface;
-use FOS\ElasticaBundle\Repository;
+use FOS\ElasticaBundleLegacy\Finder\FinderInterface;
+use FOS\ElasticaBundleLegacy\Repository;
 
 /**
  * @author Richard Miller <info@limethinking.co.uk>

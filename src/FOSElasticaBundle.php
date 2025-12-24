@@ -9,15 +9,15 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle;
+namespace FOS\ElasticaBundleLegacy;
 
-use FOS\ElasticaBundle\DependencyInjection\Compiler\ConfigSourcePass;
-use FOS\ElasticaBundle\DependencyInjection\Compiler\IndexPass;
-use FOS\ElasticaBundle\DependencyInjection\Compiler\RegisterPagerPersistersPass;
-use FOS\ElasticaBundle\DependencyInjection\Compiler\TransformerPass;
+use FOS\ElasticaBundleLegacy\DependencyInjection\Compiler\ConfigSourcePass;
+use FOS\ElasticaBundleLegacy\DependencyInjection\Compiler\IndexPass;
+use FOS\ElasticaBundleLegacy\DependencyInjection\Compiler\RegisterPagerPersistersPass;
+use FOS\ElasticaBundleLegacy\DependencyInjection\Compiler\TransformerPass;
 use Symfony\Component\DependencyInjection\ContainerBuilder;
-use FOS\ElasticaBundle\DependencyInjection\Compiler\RegisterPagerProvidersPass;
-use FOS\ElasticaBundle\DependencyInjection\Compiler\RegisterPersistersPass;
+use FOS\ElasticaBundleLegacy\DependencyInjection\Compiler\RegisterPagerProvidersPass;
+use FOS\ElasticaBundleLegacy\DependencyInjection\Compiler\RegisterPersistersPass;
 use Symfony\Component\HttpKernel\Bundle\Bundle;
 
 class FOSElasticaBundle extends Bundle

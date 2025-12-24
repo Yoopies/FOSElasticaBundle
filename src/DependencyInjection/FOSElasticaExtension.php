@@ -9,11 +9,11 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\DependencyInjection;
+namespace FOS\ElasticaBundleLegacy\DependencyInjection;
 
 use Elastica\Client as ElasticaClient;
-use FOS\ElasticaBundle\Elastica\Client;
-use FOS\ElasticaBundle\Manager\RepositoryManagerInterface;
+use FOS\ElasticaBundleLegacy\Elastica\Client;
+use FOS\ElasticaBundleLegacy\Manager\RepositoryManagerInterface;
 use Symfony\Component\Config\FileLocator;
 use Symfony\Component\DependencyInjection\Alias;
 use Symfony\Component\DependencyInjection\ChildDefinition;

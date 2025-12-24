@@ -1,5 +1,5 @@
 <?php
-namespace FOS\ElasticaBundle\Tests\Unit\Mocks;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Mocks;
 
 use Doctrine\ODM\MongoDB\DocumentRepository;
 

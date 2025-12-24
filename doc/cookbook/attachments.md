@@ -92,7 +92,7 @@ The interface requires the getId() and the setElasticHighlights() method. You wi
 methods to view the output. An example entity is displayed below.
 
 ```php
-use FOS\ElasticaBundle\Transformer\HighlightableModelInterface;
+use FOS\ElasticaBundleLegacy\Transformer\HighlightableModelInterface;
 
 class Library implements HighlightableModelInterface {
 

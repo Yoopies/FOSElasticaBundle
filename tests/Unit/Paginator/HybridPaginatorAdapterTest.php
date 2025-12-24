@@ -9,13 +9,13 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Event;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Event;
 
-use FOS\ElasticaBundle\Paginator\HybridPaginatorAdapter;
+use FOS\ElasticaBundleLegacy\Paginator\HybridPaginatorAdapter;
 use Elastica\Query;
 use Elastica\SearchableInterface;
-use FOS\ElasticaBundle\Transformer\ElasticaToModelTransformerInterface;
-use FOS\ElasticaBundle\Tests\Unit\UnitTestHelper;
+use FOS\ElasticaBundleLegacy\Transformer\ElasticaToModelTransformerInterface;
+use FOS\ElasticaBundleLegacy\Tests\Unit\UnitTestHelper;
 
 class HybridPaginatorAdapterTest extends UnitTestHelper
 {

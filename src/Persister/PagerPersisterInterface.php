@@ -1,7 +1,7 @@
 <?php
-namespace FOS\ElasticaBundle\Persister;
+namespace FOS\ElasticaBundleLegacy\Persister;
 
-use FOS\ElasticaBundle\Provider\PagerInterface;
+use FOS\ElasticaBundleLegacy\Provider\PagerInterface;
 
 interface PagerPersisterInterface
 {

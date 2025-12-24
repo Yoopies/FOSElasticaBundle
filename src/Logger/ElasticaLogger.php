@@ -9,7 +9,7 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Logger;
+namespace FOS\ElasticaBundleLegacy\Logger;
 
 use Psr\Log\AbstractLogger;
 use Psr\Log\LoggerInterface;

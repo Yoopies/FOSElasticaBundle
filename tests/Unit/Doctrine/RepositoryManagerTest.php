@@ -9,13 +9,13 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Doctrine;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Doctrine;
 
 use Doctrine\Persistence\ManagerRegistry;;
-use FOS\ElasticaBundle\Doctrine\RepositoryManager;
-use FOS\ElasticaBundle\Finder\TransformedFinder;
-use FOS\ElasticaBundle\Manager\RepositoryManagerInterface;
-use FOS\ElasticaBundle\Repository;
+use FOS\ElasticaBundleLegacy\Doctrine\RepositoryManager;
+use FOS\ElasticaBundleLegacy\Finder\TransformedFinder;
+use FOS\ElasticaBundleLegacy\Manager\RepositoryManagerInterface;
+use FOS\ElasticaBundleLegacy\Repository;
 use PHPUnit\Framework\TestCase;
 
 class CustomRepository

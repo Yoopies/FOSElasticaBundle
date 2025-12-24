@@ -9,9 +9,9 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Serializer;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Serializer;
 
-use FOS\ElasticaBundle\Serializer\Callback;
+use FOS\ElasticaBundleLegacy\Serializer\Callback;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\Serializer\SerializerInterface;
 

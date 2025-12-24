@@ -1,16 +1,16 @@
 <?php
 
-namespace FOS\ElasticaBundle\Tests\Unit\Doctrine;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Doctrine;
 
 use Doctrine\Persistence\ObjectManager;
 use Doctrine\DBAL\Connection;
 use Doctrine\ORM\Configuration;
 use Doctrine\ORM\EntityManagerInterface;
-use FOS\ElasticaBundle\Doctrine\RegisterListenersService;
-use FOS\ElasticaBundle\Persister\Event\Events;
-use FOS\ElasticaBundle\Persister\Event\PostInsertObjectsEvent;
-use FOS\ElasticaBundle\Persister\ObjectPersisterInterface;
-use FOS\ElasticaBundle\Provider\PagerInterface;
+use FOS\ElasticaBundleLegacy\Doctrine\RegisterListenersService;
+use FOS\ElasticaBundleLegacy\Persister\Event\Events;
+use FOS\ElasticaBundleLegacy\Persister\Event\PostInsertObjectsEvent;
+use FOS\ElasticaBundleLegacy\Persister\ObjectPersisterInterface;
+use FOS\ElasticaBundleLegacy\Provider\PagerInterface;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\EventDispatcher\EventDispatcher;
 use Symfony\Component\EventDispatcher\EventDispatcherInterface;

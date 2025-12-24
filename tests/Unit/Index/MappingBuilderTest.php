@@ -9,11 +9,11 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Index;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Index;
 
-use FOS\ElasticaBundle\Configuration\IndexTemplateConfig;
-use FOS\ElasticaBundle\Configuration\TypeConfig;
-use FOS\ElasticaBundle\Index\MappingBuilder;
+use FOS\ElasticaBundleLegacy\Configuration\IndexTemplateConfig;
+use FOS\ElasticaBundleLegacy\Configuration\TypeConfig;
+use FOS\ElasticaBundleLegacy\Index\MappingBuilder;
 use PHPUnit\Framework\TestCase;
 
 class MappingBuilderTest extends TestCase

@@ -1,8 +1,8 @@
 <?php
 
-namespace FOS\ElasticaBundle\Tests\Configuration;
+namespace FOS\ElasticaBundleLegacy\Tests\Configuration;
 
-use FOS\ElasticaBundle\Configuration\IndexTemplateConfig;
+use FOS\ElasticaBundleLegacy\Configuration\IndexTemplateConfig;
 use PHPUnit\Framework\TestCase;
 
 class IndexTemplateConfigTest extends TestCase

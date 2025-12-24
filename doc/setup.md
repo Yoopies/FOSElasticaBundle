@@ -36,7 +36,7 @@ class AppKernel extends Kernel
     {
         $bundles = array(
             // ...
-            new FOS\ElasticaBundle\FOSElasticaBundle(),
+            new FOS\ElasticaBundleLegacy\FOSElasticaBundle(),
         );
 
         // ...

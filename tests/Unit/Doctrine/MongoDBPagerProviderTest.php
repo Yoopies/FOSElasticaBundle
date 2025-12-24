@@ -1,16 +1,16 @@
 <?php
 
-namespace FOS\ElasticaBundle\Tests\Unit\Doctrine;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Doctrine;
 
 use Doctrine\ODM\MongoDB\DocumentManager;
 use Doctrine\ODM\MongoDB\DocumentRepository;
 use Doctrine\ODM\MongoDB\Query\Builder;
-use FOS\ElasticaBundle\Doctrine\MongoDBPagerProvider;
-use FOS\ElasticaBundle\Doctrine\RegisterListenersService;
-use FOS\ElasticaBundle\Provider\PagerfantaPager;
-use FOS\ElasticaBundle\Provider\PagerInterface;
-use FOS\ElasticaBundle\Provider\PagerProviderInterface;
-use FOS\ElasticaBundle\Tests\Unit\Mocks\DoctrineMongoDBCustomRepositoryMock;
+use FOS\ElasticaBundleLegacy\Doctrine\MongoDBPagerProvider;
+use FOS\ElasticaBundleLegacy\Doctrine\RegisterListenersService;
+use FOS\ElasticaBundleLegacy\Provider\PagerfantaPager;
+use FOS\ElasticaBundleLegacy\Provider\PagerInterface;
+use FOS\ElasticaBundleLegacy\Provider\PagerProviderInterface;
+use FOS\ElasticaBundleLegacy\Tests\Unit\Mocks\DoctrineMongoDBCustomRepositoryMock;
 use Pagerfanta\Adapter\DoctrineODMMongoDBAdapter;
 use PHPUnit\Framework\TestCase;
 use Symfony\Bridge\Doctrine\ManagerRegistry;

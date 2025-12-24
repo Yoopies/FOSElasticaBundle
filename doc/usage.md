@@ -90,7 +90,7 @@ fos_elastica:
 You can now use the index wide finder service `fos_elastica.finder.app`:
 
 ```php
-/** var FOS\ElasticaBundle\Finder\MappedFinder */
+/** var FOS\ElasticaBundleLegacy\Finder\MappedFinder */
 $finder = $this->container->get('fos_elastica.finder.app');
 
 // Returns a mixed array of any objects mapped
@@ -116,10 +116,10 @@ fos_elastica:
 An example for using a repository:
 
 ```php
-/** var FOS\ElasticaBundle\Manager\RepositoryManager */
+/** var FOS\ElasticaBundleLegacy\Manager\RepositoryManager */
 $repositoryManager = $this->container->get('fos_elastica.manager');
 
-/** var FOS\ElasticaBundle\Repository */
+/** var FOS\ElasticaBundleLegacy\Repository */
 $repository = $repositoryManager->getRepository('UserBundle:User');
 
 /** var array of Acme\UserBundle\Entity\User */

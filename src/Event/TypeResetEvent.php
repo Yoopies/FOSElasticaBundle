@@ -9,7 +9,7 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Event;
+namespace FOS\ElasticaBundleLegacy\Event;
 
 use Symfony\Component\EventDispatcher\Event;
 
@@ -21,12 +21,12 @@ use Symfony\Component\EventDispatcher\Event;
 class TypeResetEvent extends IndexEvent
 {
     /**
-     * @Event("FOS\ElasticaBundle\Event\TypeResetEvent")
+     * @Event("FOS\ElasticaBundleLegacy\Event\TypeResetEvent")
      */
     const PRE_TYPE_RESET = 'elastica.index.type_pre_reset';
 
     /**
-     * @Event("FOS\ElasticaBundle\Event\TypeResetEvent")
+     * @Event("FOS\ElasticaBundleLegacy\Event\TypeResetEvent")
      */
     const POST_TYPE_RESET = 'elastica.index.type_post_reset';
 

@@ -9,7 +9,7 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Transformer;
+namespace FOS\ElasticaBundleLegacy\Transformer;
 
 use Symfony\Component\PropertyAccess\PropertyAccessorInterface;
 

@@ -9,13 +9,13 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Persister;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Persister;
 
 use Elastica\Type;
-use FOS\ElasticaBundle\Persister\ObjectSerializerPersister;
-use FOS\ElasticaBundle\Serializer\Callback;
-use FOS\ElasticaBundle\Transformer\ModelToElasticaIdentifierTransformer;
-use FOS\ElasticaBundle\Tests\Unit\Mocks\ObjectSerializerPersisterPOPO as POPO;
+use FOS\ElasticaBundleLegacy\Persister\ObjectSerializerPersister;
+use FOS\ElasticaBundleLegacy\Serializer\Callback;
+use FOS\ElasticaBundleLegacy\Transformer\ModelToElasticaIdentifierTransformer;
+use FOS\ElasticaBundleLegacy\Tests\Unit\Mocks\ObjectSerializerPersisterPOPO as POPO;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\PropertyAccess\PropertyAccess;
 

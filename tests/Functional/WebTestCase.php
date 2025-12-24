@@ -18,9 +18,9 @@
  * with this source code in the file LICENSE.
  */
 
-namespace FOS\ElasticaBundle\Tests\Functional;
+namespace FOS\ElasticaBundleLegacy\Tests\Functional;
 
-use FOS\ElasticaBundle\Tests\Functional\app\AppKernel;
+use FOS\ElasticaBundleLegacy\Tests\Functional\app\AppKernel;
 use Symfony\Bundle\FrameworkBundle\Test\KernelTestCase as BaseKernelTestCase;
 use Symfony\Component\Filesystem\Filesystem;
 

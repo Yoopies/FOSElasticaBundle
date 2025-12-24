@@ -1,16 +1,16 @@
 <?php
 
-namespace FOS\ElasticaBundle\Tests\Unit\Index;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Index;
 
 use Elastica\Client;
 use Elastica\Request;
-use FOS\ElasticaBundle\Configuration\IndexTemplateConfig;
-use FOS\ElasticaBundle\Configuration\ManagerInterface;
-use FOS\ElasticaBundle\Elastica\IndexTemplate;
-use FOS\ElasticaBundle\Index\IndexTemplateManager;
-use FOS\ElasticaBundle\Index\MappingBuilder;
-use FOS\ElasticaBundle\Index\ResetterInterface;
-use FOS\ElasticaBundle\Index\TemplateResetter;
+use FOS\ElasticaBundleLegacy\Configuration\IndexTemplateConfig;
+use FOS\ElasticaBundleLegacy\Configuration\ManagerInterface;
+use FOS\ElasticaBundleLegacy\Elastica\IndexTemplate;
+use FOS\ElasticaBundleLegacy\Index\IndexTemplateManager;
+use FOS\ElasticaBundleLegacy\Index\MappingBuilder;
+use FOS\ElasticaBundleLegacy\Index\ResetterInterface;
+use FOS\ElasticaBundleLegacy\Index\TemplateResetter;
 use PHPUnit\Framework\TestCase;
 use Prophecy\Argument;
 

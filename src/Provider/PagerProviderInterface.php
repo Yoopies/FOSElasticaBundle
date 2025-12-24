@@ -1,5 +1,5 @@
 <?php
-namespace FOS\ElasticaBundle\Provider;
+namespace FOS\ElasticaBundleLegacy\Provider;
 
 interface PagerProviderInterface
 {

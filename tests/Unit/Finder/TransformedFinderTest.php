@@ -9,15 +9,15 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Finder;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Finder;
 
 use Elastica\Query;
 use Elastica\ResultSet;
 use Elastica\SearchableInterface;
-use FOS\ElasticaBundle\Finder\TransformedFinder;
-use FOS\ElasticaBundle\Paginator\HybridPaginatorAdapter;
-use FOS\ElasticaBundle\Paginator\TransformedPaginatorAdapter;
-use FOS\ElasticaBundle\Transformer\ElasticaToModelTransformerInterface;
+use FOS\ElasticaBundleLegacy\Finder\TransformedFinder;
+use FOS\ElasticaBundleLegacy\Paginator\HybridPaginatorAdapter;
+use FOS\ElasticaBundleLegacy\Paginator\TransformedPaginatorAdapter;
+use FOS\ElasticaBundleLegacy\Transformer\ElasticaToModelTransformerInterface;
 use Pagerfanta\Pagerfanta;
 use PHPUnit\Framework\TestCase;
 

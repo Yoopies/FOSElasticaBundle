@@ -7,7 +7,7 @@
     <services>
         <defaults public="false" />
 
-        <service id="fos_elastica.command.create" class="FOS\ElasticaBundle\Command\CreateCommand">
+        <service id="fos_elastica.command.create" class="FOS\ElasticaBundleLegacy\Command\CreateCommand">
             <tag name="console.command" />
             <argument type="service" id="fos_elastica.index_manager" />
             <argument type="service" id="fos_elastica.mapping_builder" />
@@ -15,7 +15,7 @@
             <argument type="service" id="fos_elastica.alias_processor" />
         </service>
 
-        <service id="fos_elastica.command.populate" class="FOS\ElasticaBundle\Command\PopulateCommand">
+        <service id="fos_elastica.command.populate" class="FOS\ElasticaBundleLegacy\Command\PopulateCommand">
             <tag name="console.command" />
             <argument type="service" id="event_dispatcher" />
             <argument type="service" id="fos_elastica.index_manager" />
@@ -24,18 +24,18 @@
             <argument type="service" id="fos_elastica.resetter" />
         </service>
 
-        <service id="fos_elastica.command.reset" class="FOS\ElasticaBundle\Command\ResetCommand">
+        <service id="fos_elastica.command.reset" class="FOS\ElasticaBundleLegacy\Command\ResetCommand">
             <tag name="console.command" />
             <argument type="service" id="fos_elastica.index_manager" />
             <argument type="service" id="fos_elastica.resetter" />
         </service>
 
-        <service id="fos_elastica.command.templates_reset" class="FOS\ElasticaBundle\Command\ResetTemplatesCommand">
+        <service id="fos_elastica.command.templates_reset" class="FOS\ElasticaBundleLegacy\Command\ResetTemplatesCommand">
             <tag name="console.command" />
             <argument type="service" id="fos_elastica.template_resetter" />
         </service>
 
-        <service id="fos_elastica.command.search" class="FOS\ElasticaBundle\Command\SearchCommand">
+        <service id="fos_elastica.command.search" class="FOS\ElasticaBundleLegacy\Command\SearchCommand">
             <tag name="console.command" />
             <argument type="service" id="fos_elastica.index_manager" />
         </service>

@@ -9,7 +9,7 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Doctrine\ORM;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Doctrine\ORM;
 
 use Doctrine\Persistence\ManagerRegistry;;
 use Doctrine\Persistence\ObjectManager;
@@ -17,7 +17,7 @@ use Doctrine\Persistence\ObjectRepository;
 use Doctrine\ORM\AbstractQuery;
 use Doctrine\ORM\Query\Expr;
 use Doctrine\ORM\QueryBuilder;
-use FOS\ElasticaBundle\Doctrine\ORM\ElasticaToModelTransformer;
+use FOS\ElasticaBundleLegacy\Doctrine\ORM\ElasticaToModelTransformer;
 use PHPUnit\Framework\TestCase;
 
 class ElasticaToModelTransformerTest extends TestCase

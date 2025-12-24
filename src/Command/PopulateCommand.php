@@ -9,21 +9,21 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Command;
+namespace FOS\ElasticaBundleLegacy\Command;
 
 use Elastica\Exception\Bulk\ResponseException as BulkResponseException;
-use FOS\ElasticaBundle\Event\IndexPopulateEvent;
-use FOS\ElasticaBundle\Event\TypePopulateEvent;
-use FOS\ElasticaBundle\Index\IndexManager;
-use FOS\ElasticaBundle\Index\Resetter;
-use FOS\ElasticaBundle\Persister\Event\Events;
-use FOS\ElasticaBundle\Persister\Event\OnExceptionEvent;
-use FOS\ElasticaBundle\Persister\Event\PostAsyncInsertObjectsEvent;
-use FOS\ElasticaBundle\Persister\Event\PostInsertObjectsEvent;
-use FOS\ElasticaBundle\Persister\InPlacePagerPersister;
-use FOS\ElasticaBundle\Persister\PagerPersisterInterface;
-use FOS\ElasticaBundle\Persister\PagerPersisterRegistry;
-use FOS\ElasticaBundle\Provider\PagerProviderRegistry;
+use FOS\ElasticaBundleLegacy\Event\IndexPopulateEvent;
+use FOS\ElasticaBundleLegacy\Event\TypePopulateEvent;
+use FOS\ElasticaBundleLegacy\Index\IndexManager;
+use FOS\ElasticaBundleLegacy\Index\Resetter;
+use FOS\ElasticaBundleLegacy\Persister\Event\Events;
+use FOS\ElasticaBundleLegacy\Persister\Event\OnExceptionEvent;
+use FOS\ElasticaBundleLegacy\Persister\Event\PostAsyncInsertObjectsEvent;
+use FOS\ElasticaBundleLegacy\Persister\Event\PostInsertObjectsEvent;
+use FOS\ElasticaBundleLegacy\Persister\InPlacePagerPersister;
+use FOS\ElasticaBundleLegacy\Persister\PagerPersisterInterface;
+use FOS\ElasticaBundleLegacy\Persister\PagerPersisterRegistry;
+use FOS\ElasticaBundleLegacy\Provider\PagerProviderRegistry;
 use Symfony\Component\Console\Command\Command;
 use Symfony\Component\Console\Helper\ProgressBar;
 use Symfony\Component\Console\Helper\QuestionHelper;

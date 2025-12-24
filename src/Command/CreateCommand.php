@@ -9,12 +9,12 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Command;
+namespace FOS\ElasticaBundleLegacy\Command;
 
-use FOS\ElasticaBundle\Configuration\ConfigManager;
-use FOS\ElasticaBundle\Index\AliasProcessor;
-use FOS\ElasticaBundle\Index\IndexManager;
-use FOS\ElasticaBundle\Index\MappingBuilder;
+use FOS\ElasticaBundleLegacy\Configuration\ConfigManager;
+use FOS\ElasticaBundleLegacy\Index\AliasProcessor;
+use FOS\ElasticaBundleLegacy\Index\IndexManager;
+use FOS\ElasticaBundleLegacy\Index\MappingBuilder;
 use Symfony\Component\Console\Command\Command;
 use Symfony\Component\Console\Input\InputInterface;
 use Symfony\Component\Console\Input\InputOption;

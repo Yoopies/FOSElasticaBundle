@@ -9,10 +9,10 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\EventListener;
+namespace FOS\ElasticaBundleLegacy\EventListener;
 
-use FOS\ElasticaBundle\Event\IndexPopulateEvent;
-use FOS\ElasticaBundle\Index\Resetter;
+use FOS\ElasticaBundleLegacy\Event\IndexPopulateEvent;
+use FOS\ElasticaBundleLegacy\Index\Resetter;
 
 /**
  * PopulateListener.

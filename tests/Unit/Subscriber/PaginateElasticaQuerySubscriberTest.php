@@ -9,12 +9,12 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Subscriber;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Subscriber;
 
 use Elastica\Query;
-use FOS\ElasticaBundle\Paginator\PartialResultsInterface;
-use FOS\ElasticaBundle\Paginator\RawPaginatorAdapter;
-use FOS\ElasticaBundle\Subscriber\PaginateElasticaQuerySubscriber;
+use FOS\ElasticaBundleLegacy\Paginator\PartialResultsInterface;
+use FOS\ElasticaBundleLegacy\Paginator\RawPaginatorAdapter;
+use FOS\ElasticaBundleLegacy\Subscriber\PaginateElasticaQuerySubscriber;
 use Knp\Component\Pager\Event\ItemsEvent;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\HttpFoundation\Request;

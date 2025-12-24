@@ -1,9 +1,9 @@
 <?php
 
-namespace FOS\ElasticaBundle\Tests\Unit\Index;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Index;
 
 use Elastica\IndexTemplate;
-use FOS\ElasticaBundle\Index\IndexTemplateManager;
+use FOS\ElasticaBundleLegacy\Index\IndexTemplateManager;
 use PHPUnit\Framework\TestCase;
 
 /**

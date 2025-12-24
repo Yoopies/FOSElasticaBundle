@@ -9,11 +9,11 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Persister\Listener;
+namespace FOS\ElasticaBundleLegacy\Persister\Listener;
 
-use FOS\ElasticaBundle\Persister\Event\Events;
-use FOS\ElasticaBundle\Persister\Event\PreInsertObjectsEvent;
-use FOS\ElasticaBundle\Provider\IndexableInterface;
+use FOS\ElasticaBundleLegacy\Persister\Event\Events;
+use FOS\ElasticaBundleLegacy\Persister\Event\PreInsertObjectsEvent;
+use FOS\ElasticaBundleLegacy\Provider\IndexableInterface;
 use Symfony\Component\EventDispatcher\EventSubscriberInterface;
 
 class FilterObjectsListener implements EventSubscriberInterface

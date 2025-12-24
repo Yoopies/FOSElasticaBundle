@@ -9,12 +9,12 @@
  * file that was distributed with this source code.
  */
 
-namespace FOS\ElasticaBundle\Tests\Unit\Doctrine;
+namespace FOS\ElasticaBundleLegacy\Tests\Unit\Doctrine;
 
 use Elastica\Index;
 use Elastica\Type;
-use FOS\ElasticaBundle\Persister\ObjectPersister;
-use FOS\ElasticaBundle\Provider\IndexableInterface;
+use FOS\ElasticaBundleLegacy\Persister\ObjectPersister;
+use FOS\ElasticaBundleLegacy\Provider\IndexableInterface;
 use PHPUnit\Framework\TestCase;
 
 class Entity
